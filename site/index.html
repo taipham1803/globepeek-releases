@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Globepeek: open a window to anywhere</title>
+<meta name="description" content="A night globe where every lit window is a public live camera. Tap one and see what it looks like there, right now. Free for iPhone and iPad.">
+<meta name="theme-color" content="#0A1020">
+<meta property="og:title" content="Globepeek: open a window to anywhere">
+<meta property="og:description" content="Every lit window on this globe is a public camera. Tap one and look out.">
+<meta property="og:image" content="https://taipham1803.github.io/globepeek-releases/img/share.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<!--app-banner-->
+<link rel="icon" href="img/icon-64.png"><link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="./"><img src="img/icon.png" alt="" width="34" height="34">Globepeek</a>
+<nav><a href="#features">Features</a><a href="#price">Price</a><a href="sources.html">Cameras</a><a href="support.html">Help</a></nav></header>
+
+<main>
+<section class="hero" id="hero">
+  <canvas id="globe" aria-label="Globe with camera windows. Drag to turn it."></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <div class="say">
+    <h1>Open a window to anywhere.</h1>
+    <p>Every lit window on this globe is a public camera. Touch one and see what it looks like there, right now.</p>
+    <div class="go"><button class="key" id="peek"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>Peek somewhere</button>
+    <a class="key quiet store" href="#get" data-store>Get the app</a></div>
+  </div>
+  <div class="lights" id="lights" role="group" aria-label="Time of day"><button aria-pressed="true" data-l="0">All windows</button><button aria-pressed="false" data-l="1">Sunrise now</button><button aria-pressed="false" data-l="2">Sunset now</button><button aria-pressed="false" data-l="3">Midnight now</button></div>
+  <p class="count" id="count"></p>
+</section>
+
+<section class="film" id="film" hidden>
+  <div class="arch"><video id="video" playsinline preload="none" poster="video/poster.jpg"></video><button class="play" id="play" aria-label="Play the film with sound"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg><span>Watch with sound</span></button></div>
+</section>
+
+<section class="now" aria-labelledby="h-now">
+  <h2 id="h-now">Out of the window at this moment</h2>
+  <p class="lead">Not recordings. These pictures load straight from the cameras while you read.</p>
+  <div class="row" id="row"></div>
+</section>
+
+<section class="feat" id="features">
+  <article class="wide"><div><h2>Follow the sunrise around the world</h2><p>Globepeek works out where the sun really is and lights only the windows where the day is starting. Or ending. Or where it is the quiet middle of the night.</p></div><figure class="arch"><img src="img/f-sunrise.jpg" alt="The globe with the line of sunrise and lit windows along it" loading="lazy" width="900" height="900"></figure></article>
+  <article class="pit"><div><h2>Step into the Cockpit</h2><p>One tap and the globe turns into an instrument panel, with night sight, a heat look and today's earthquakes from the U.S. Geological Survey. The looks are effects, and the app says so.</p></div><figure class="arch"><img src="img/f-cockpit.jpg" alt="The green Cockpit globe with flight data" loading="lazy" width="900" height="900"></figure></article>
+  <div class="tiles">
+    <article><h3>Camera wall</h3><p>Four windows at once on iPad, two on iPhone.</p><img src="img/f-wall.jpg" alt="" loading="lazy"></article>
+    <article><h3>Window mode</h3><p>Only the view and a clock, for the tablet on your desk.</p><img src="img/f-window.jpg" alt="" loading="lazy"></article>
+    <article><h3>Passport</h3><p>Look out for ten seconds and the country stamps your passport.</p><img src="img/f-passport.jpg" alt="" loading="lazy"></article>
+    <article><h3>Postcards</h3><p>Send the view as it is, with its place, time and weather.</p><img src="img/f-postcard.jpg" alt="" loading="lazy"></article>
+    <article><h3>Window compass</h3><p>Point your phone and see which windows lie that way.</p><img src="img/f-compass.jpg" alt="" loading="lazy"></article>
+    <article><h3>Look around</h3><p>360° photos and landmarks to circle in 3D.</p><img src="img/f-sphere.jpg" alt="" loading="lazy"></article>
+  </div>
+</section>
+
+<section class="plain" id="honest">
+  <h2>We tell you what you are looking at</h2>
+  <p class="lead">Many "live" apps show old clips. Every window in Globepeek carries one of these signs.</p>
+  <ul><li><b class="live">Live video</b>A stream that is running now.</li><li><b class="clip">Short clip</b>A few seconds of video, renewed every few minutes.</li><li><b class="still">Picture</b>A photo, with the time it was taken and when the next one comes.</li></ul>
+  <p>Our computers knock on the cameras' doors every night. When one stays dark, the app moves on to a window nearby. Some will still be off when you come by. That is how it goes with real cameras.</p>
+</section>
+
+<section class="price" id="price">
+  <h2>Every camera is free to watch</h2>
+  <div class="cols">
+    <article><h3>Free</h3><ul><li>All cameras, search, Peek, sunrise and sunset</li><li>Saved windows without a limit, and the passport</li><li>Compass, world clock, landmarks, 360° photos</li><li>Night sight, basic postcards and photo stamps</li><li>All five app icons</li></ul><p>With some ads. None on your first day, and none on a camera's picture.</p></article>
+    <article class="pro"><h3>Pro</h3><ul><li>No ads at all</li><li>Camera wall and Window mode as long as you like</li><li>The whole Cockpit and every colored glass</li><li>Every postcard, moving ones too</li><li>Folders, iCloud, more widgets and globe colors</li></ul><p><strong>$14.99 a year, or $24.99 once and yours forever.</strong> Prices for the U.S.; they differ a little elsewhere.</p></article>
+  </div>
+</section>
+
+<section class="faq">
+  <h2>Good to know</h2>
+  <details><summary>Where do the cameras come from?</summary><p>From public agencies that publish them for everyone, such as road, water and volcano services, and from channels that stream their own cameras. No private or unprotected cameras. <a href="sources.html">See every source and its license.</a></p></details>
+  <details><summary>Do I need an account?</summary><p>No. There is no sign-up, and we do not know what you watch.</p></details>
+  <details><summary>Does it use much data?</summary><p>Pictures use very little. Live video uses about as much as any video, and you can turn off video over mobile data in Settings.</p></details>
+  <details><summary>Is there an Android version?</summary><p>Not yet. We are considering it after the iPhone and iPad version.</p></details>
+  <details><summary>I run one of these cameras and want it gone.</summary><p>Write to us and it is switched off for everyone, usually within a day. <a href="sources.html#remove">How to ask</a></p></details>
+</section>
+
+<section class="get" id="get">
+  <img src="img/icon.png" alt="" width="96" height="96">
+  <h2>The view is waiting.</h2>
+  <p id="soon">Coming to the App Store for iPhone and iPad with iOS 18 or later.</p>
+  <a class="key store" data-store hidden>Get it on the App Store</a>
+</section>
+</main>
+
+<footer><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Help and contact</a><a href="sources.html">Camera sources</a></nav><p>Place names: GeoNames, CC BY 4.0. Map: Natural Earth. Night lights: NASA. 360° photos: Poly Haven, CC0.</p><p>© 2026 Tai Pham</p></footer>
+
+<dialog id="window"><div class="pane"><div class="glass" id="glass"></div><div class="leaf l"></div><div class="leaf r"></div></div>
+<div class="about"><span class="sign" id="w-kind"></span><h2 id="w-name"></h2><p id="w-place"></p><p class="time" id="w-time"></p><p class="credit" id="w-credit"></p>
+<div class="go"><button class="key" id="w-next">Another window</button><button class="key quiet" id="w-close">Close</button></div></div></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

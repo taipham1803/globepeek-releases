@@ -1,0 +1,9 @@
+site/data/cameras*
+site/data/version.json
+site/data/status.json
+catalog/raw/*.json
+catalog/raw/*.geojson
+catalog/raw/*.txt
+catalog/raw/feeds/
+catalog/new/
+.DS_Store

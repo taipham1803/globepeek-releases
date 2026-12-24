@@ -1,0 +1,2380 @@
+[
+ {
+  "id": "NDW4PC7vfSY",
+  "name": "Shibuya Crossing",
+  "place": "Tokyo",
+  "country": "JP",
+  "lat": 35.6595,
+  "lon": 139.7005,
+  "exact": "exact",
+  "cats": [
+   "city",
+   "landmark"
+  ],
+  "score": 1000,
+  "channel": "Shibuya Television",
+  "channelUrl": "https://www.youtube.com/@shibuyatelevision"
+ },
+ {
+  "id": "f50R4vDlCmA",
+  "name": "Shibuya streets",
+  "place": "Tokyo",
+  "country": "JP",
+  "lat": 35.659,
+  "lon": 139.7016,
+  "exact": "city",
+  "cats": [
+   "city"
+  ],
+  "score": 820,
+  "channel": "iTSCOM",
+  "channelUrl": "https://www.youtube.com/@itscomch"
+ },
+ {
+  "id": "2PIdi3Xa7TY",
+  "name": "Haneda Airport, Terminal 2",
+  "place": "Tokyo",
+  "country": "JP",
+  "lat": 35.5494,
+  "lon": 139.7798,
+  "exact": "exact",
+  "cats": [
+   "airport"
+  ],
+  "score": 880,
+  "channel": "日テレNEWS",
+  "channelUrl": "https://www.youtube.com/@ntv_news"
+ },
+ {
+  "id": "ABJKHT5ZrF4",
+  "name": "Kyoto Station bus plaza",
+  "place": "Kyoto",
+  "country": "JP",
+  "lat": 34.9875,
+  "lon": 135.7587,
+  "exact": "exact",
+  "cats": [
+   "city"
+  ],
+  "score": 780,
+  "channel": "京都市観光協会_Live配信",
+  "channelUrl": "https://www.youtube.com/@DMOKYOTO_Live"
+ },
+ {
+  "id": "2WB7nCKjijg",
+  "name": "Togetsukyo Bridge, Arashiyama",
+  "place": "Kyoto",
+  "country": "JP",
+  "lat": 35.0129,
+  "lon": 135.6778,
+  "exact": "exact",
+  "cats": [
+   "landmark",
+   "river"
+  ],
+  "score": 940,
+  "channel": "京都市観光協会_Live配信",
+  "channelUrl": "https://www.youtube.com/@DMOKYOTO_Live"
+ },
+ {
+  "id": "6OgYfTMOmhY",
+  "name": "Dotonbori and the Glico runner",
+  "place": "Osaka",
+  "country": "JP",
+  "lat": 34.6687,
+  "lon": 135.5013,
+  "exact": "exact",
+  "cats": [
+   "city",
+   "landmark"
+  ],
+  "score": 950,
+  "channel": "MBS NEWS",
+  "channelUrl": "https://www.youtube.com/@mbsnews"
+ },
+ {
+  "id": "F2NbYrc-gBU",
+  "name": "Mount Fuji from Lake Yamanaka",
+  "place": "Yamanakako",
+  "country": "JP",
+  "lat": 35.4186,
+  "lon": 138.875,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "lake",
+   "landmark"
+  ],
+  "score": 1000,
+  "channel": "【KTV】ケーブルテレビ河口湖",
+  "channelUrl": "https://www.youtube.com/@KawaguchikoTV"
+ },
+ {
+  "id": "0W-sxbJ-6AM",
+  "name": "Mount Moiwa summit",
+  "place": "Sapporo",
+  "country": "JP",
+  "lat": 43.0224,
+  "lon": 141.3226,
+  "exact": "exact",
+  "cats": [
+   "mountain",
+   "city",
+   "snow"
+  ],
+  "score": 860,
+  "channel": "札幌もいわ山ロープウェイ【公式】",
+  "channelUrl": "https://www.youtube.com/@mt.moiwa.official"
+ },
+ {
+  "id": "PeElJClXtzE",
+  "name": "Sakurajima volcano",
+  "place": "Tarumizu",
+  "country": "JP",
+  "lat": 31.585,
+  "lon": 130.657,
+  "exact": "city",
+  "cats": [
+   "volcano",
+   "mountain"
+  ],
+  "score": 960,
+  "channel": "財宝公式チャンネル",
+  "channelUrl": "https://www.youtube.com/@ZAIHOCH"
+ },
+ {
+  "id": "VWpOgCVKoK4",
+  "name": "Busena beach, Okinawa",
+  "place": "Nago",
+  "country": "JP",
+  "lat": 26.539,
+  "lon": 127.935,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 830,
+  "channel": "TheTerraceHotels",
+  "channelUrl": "https://www.youtube.com/@TheTerraceHotels"
+ },
+ {
+  "id": "IcTMxC_k57A",
+  "name": "Gyeongbokgung Palace",
+  "place": "Seoul",
+  "country": "KR",
+  "lat": 37.5759,
+  "lon": 126.9769,
+  "exact": "city",
+  "cats": [
+   "landmark",
+   "city"
+  ],
+  "score": 930,
+  "channel": "GiGAeyes Live TV",
+  "channelUrl": "https://www.youtube.com/@GiGAeyesLiveTV"
+ },
+ {
+  "id": "C3hW1VrwmNc",
+  "name": "Seoul Station plaza",
+  "place": "Seoul",
+  "country": "KR",
+  "lat": 37.5547,
+  "lon": 126.9707,
+  "exact": "exact",
+  "cats": [
+   "city"
+  ],
+  "score": 800,
+  "channel": "GiGAeyes Live TV",
+  "channelUrl": "https://www.youtube.com/@GiGAeyesLiveTV"
+ },
+ {
+  "id": "veNquzwc_TY",
+  "name": "Haeundae Beach",
+  "place": "Busan",
+  "country": "KR",
+  "lat": 35.1587,
+  "lon": 129.1604,
+  "exact": "exact",
+  "cats": [
+   "coast",
+   "city"
+  ],
+  "score": 910,
+  "channel": "Busan Haeundae Live [부산 해운대 라이브]",
+  "channelUrl": "https://www.youtube.com/@BusanHaeundaeLive"
+ },
+ {
+  "id": "z_fY1pj1VBw",
+  "name": "Taipei 101 from Elephant Mountain",
+  "place": "Taipei",
+  "country": "TW",
+  "lat": 25.0273,
+  "lon": 121.5707,
+  "exact": "exact",
+  "cats": [
+   "city",
+   "landmark"
+  ],
+  "score": 960,
+  "channel": "Taipei Travel Live Cam  台北觀光即時影像 ",
+  "channelUrl": "https://www.youtube.com/@taipeitravelofficial"
+ },
+ {
+  "id": "j2L_559nCjc",
+  "name": "Alishan sea of clouds",
+  "place": "Alishan",
+  "country": "TW",
+  "lat": 23.4668,
+  "lon": 120.6953,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "sky"
+  ],
+  "score": 920,
+  "channel": "阿里山國家風景區管理處",
+  "channelUrl": "https://www.youtube.com/@Alishannsa"
+ },
+ {
+  "id": "C03Itx8iSC0",
+  "name": "Lovers' Viewing Platform, Shoushan",
+  "place": "Kaohsiung",
+  "country": "TW",
+  "lat": 22.653,
+  "lon": 120.266,
+  "exact": "city",
+  "cats": [
+   "city",
+   "harbor"
+  ],
+  "score": 850,
+  "channel": "高雄旅遊網",
+  "channelUrl": "https://www.youtube.com/@travelkhh"
+ },
+ {
+  "id": "JhQuR77AR7U",
+  "name": "Taiwan's east coast at Doulih",
+  "place": "Taitung",
+  "country": "TW",
+  "lat": 23.0556,
+  "lon": 121.3386,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 830,
+  "channel": "東部海岸國家風景區管理處",
+  "channelUrl": "https://www.youtube.com/@eastcoastnsa0501"
+ },
+ {
+  "id": "wWEnxWA7nnY",
+  "name": "Taoyuan Airport, north runway",
+  "place": "Taoyuan",
+  "country": "TW",
+  "lat": 25.0797,
+  "lon": 121.2342,
+  "exact": "exact",
+  "cats": [
+   "airport"
+  ],
+  "score": 860,
+  "channel": "Taoyuan Airport",
+  "channelUrl": "https://www.youtube.com/@taoyuanairport"
+ },
+ {
+  "id": "tn07-5zWlug",
+  "name": "Victoria Harbour from the Peak",
+  "place": "Hong Kong",
+  "country": "HK",
+  "lat": 22.2759,
+  "lon": 114.1455,
+  "exact": "city",
+  "cats": [
+   "city",
+   "harbor",
+   "landmark"
+  ],
+  "score": 980,
+  "channel": "HK360VR",
+  "channelUrl": "https://www.youtube.com/@hk360vr"
+ },
+ {
+  "id": "rQ3VvxadJeo",
+  "name": "Downtown Singapore",
+  "place": "Singapore",
+  "country": "SG",
+  "lat": 1.2834,
+  "lon": 103.8515,
+  "exact": "city",
+  "cats": [
+   "city"
+  ],
+  "score": 900,
+  "channel": "SingReef",
+  "channelUrl": "https://www.youtube.com/@SingReef"
+ },
+ {
+  "id": "SxzLPHGBkIc",
+  "name": "Singapore metro trains",
+  "place": "Singapore",
+  "country": "SG",
+  "lat": 1.3521,
+  "lon": 103.8198,
+  "exact": "city",
+  "cats": [
+   "trains",
+   "city"
+  ],
+  "score": 760,
+  "channel": "RailCam Singapore",
+  "channelUrl": "https://www.youtube.com/@railcamsg"
+ },
+ {
+  "id": "aoVBpEaz_ew",
+  "name": "Crystal Bay, Koh Samui",
+  "place": "Koh Samui",
+  "country": "TH",
+  "lat": 9.47,
+  "lon": 100.05,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 920,
+  "channel": "The Real Samui Webcam",
+  "channelUrl": "https://www.youtube.com/@TheRealSamuiWebcam"
+ },
+ {
+  "id": "54qgxiqQQb8",
+  "name": "Fisherman's Village, Koh Samui",
+  "place": "Koh Samui",
+  "country": "TH",
+  "lat": 9.559,
+  "lon": 100.03,
+  "exact": "city",
+  "cats": [
+   "city",
+   "coast"
+  ],
+  "score": 800,
+  "channel": "The Real Samui Webcam",
+  "channelUrl": "https://www.youtube.com/@TheRealSamuiWebcam"
+ },
+ {
+  "id": "t77x5KmPD4A",
+  "name": "Koh Chang beach",
+  "place": "Koh Chang",
+  "country": "TH",
+  "lat": 12.05,
+  "lon": 102.32,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 850,
+  "channel": "Koh Chang Live Camera",
+  "channelUrl": "https://www.youtube.com/@KohChangLiveCamera"
+ },
+ {
+  "id": "PPJ55qdY3pw",
+  "name": "Hua Hin beach",
+  "place": "Hua Hin",
+  "country": "TH",
+  "lat": 12.5684,
+  "lon": 99.9577,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 830,
+  "channel": "Centara Grand Beach Resort Hua Hin",
+  "channelUrl": "https://www.youtube.com/@CentaraHuahin-chbr"
+ },
+ {
+  "id": "wLf3IMoxEWA",
+  "name": "Mayon volcano",
+  "place": "Albay",
+  "country": "PH",
+  "lat": 13.2548,
+  "lon": 123.6861,
+  "exact": "city",
+  "cats": [
+   "volcano",
+   "mountain"
+  ],
+  "score": 970,
+  "channel": "MayonStream Lab",
+  "channelUrl": "https://www.youtube.com/@MayonStreamLab"
+ },
+ {
+  "id": "kTIrhoR48wk",
+  "name": "Vinh Tuy Bridge and the Red River",
+  "place": "Hanoi",
+  "country": "VN",
+  "lat": 21.0,
+  "lon": 105.88,
+  "exact": "city",
+  "cats": [
+   "city",
+   "river"
+  ],
+  "score": 850,
+  "channel": "Ha Noi Live Cam",
+  "channelUrl": "https://www.youtube.com/@HanoiLiveCam"
+ },
+ {
+  "id": "dbX4xaD4hg4",
+  "name": "Mount Merapi",
+  "place": "Yogyakarta",
+  "country": "ID",
+  "lat": -7.5407,
+  "lon": 110.4457,
+  "exact": "city",
+  "cats": [
+   "volcano",
+   "mountain"
+  ],
+  "score": 960,
+  "channel": "Badan Geologi",
+  "channelUrl": "https://www.youtube.com/@BadanGeologiBG"
+ },
+ {
+  "id": "30dXMUUDaHc",
+  "name": "Malioboro street",
+  "place": "Yogyakarta",
+  "country": "ID",
+  "lat": -7.7926,
+  "lon": 110.3658,
+  "exact": "city",
+  "cats": [
+   "city"
+  ],
+  "score": 780,
+  "channel": "JITV Pemda DIY",
+  "channelUrl": "https://www.youtube.com/@JITVPemdaDIY"
+ },
+ {
+  "id": "5ppU7BqHdvs",
+  "name": "Kalupur Swaminarayan temple",
+  "place": "Ahmedabad",
+  "country": "IN",
+  "lat": 23.03,
+  "lon": 72.589,
+  "exact": "city",
+  "cats": [
+   "landmark"
+  ],
+  "score": 760,
+  "channel": "Kalupur Mandir",
+  "channelUrl": "https://www.youtube.com/@swaminarayantemplekalupur"
+ },
+ {
+  "id": "xytHO8TgCBE",
+  "name": "Popocatépetl volcano",
+  "place": "Tlamacas",
+  "country": "MX",
+  "lat": 19.07,
+  "lon": -98.64,
+  "exact": "city",
+  "cats": [
+   "volcano",
+   "mountain"
+  ],
+  "score": 970,
+  "channel": "webcamsdemexico",
+  "channelUrl": "https://www.youtube.com/@webcamsdemexico"
+ },
+ {
+  "id": "lTwfmHr_QdQ",
+  "name": "Cozumel shore",
+  "place": "Cozumel",
+  "country": "MX",
+  "lat": 20.5083,
+  "lon": -86.9458,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 860,
+  "channel": "Webcams de México TV / Canal 7",
+  "channelUrl": "https://www.youtube.com/@WebcamsMXCanal7"
+ },
+ {
+  "id": "xMJrMGtXEGI",
+  "name": "Puerto Vallarta bay",
+  "place": "Puerto Vallarta",
+  "country": "MX",
+  "lat": 20.6534,
+  "lon": -105.2253,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 860,
+  "channel": "Webcams de México TV / Canal 6",
+  "channelUrl": "https://www.youtube.com/@WebcamsMXCanal6"
+ },
+ {
+  "id": "WtoxxHADnGk",
+  "name": "Rainforest fruit feeder, Canopy Lodge",
+  "place": "El Valle de Antón",
+  "country": "PA",
+  "lat": 8.62,
+  "lon": -80.13,
+  "exact": "city",
+  "cats": [
+   "animals",
+   "park"
+  ],
+  "score": 930,
+  "channel": "Cornell Lab Bird Cams",
+  "channelUrl": "https://www.youtube.com/@CornellBirdCams"
+ },
+ {
+  "id": "_ZXMjk5K0_s",
+  "name": "Eagle Beach",
+  "place": "Aruba",
+  "country": "AW",
+  "lat": 12.553,
+  "lon": -70.057,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 910,
+  "channel": "SHOWME Caribbean",
+  "channelUrl": "https://www.youtube.com/@SHOWMECaribbean"
+ },
+ {
+  "id": "28U-t3fA9ks",
+  "name": "Handelskade waterfront",
+  "place": "Willemstad",
+  "country": "CW",
+  "lat": 12.1064,
+  "lon": -68.9335,
+  "exact": "exact",
+  "cats": [
+   "city",
+   "harbor",
+   "landmark"
+  ],
+  "score": 920,
+  "channel": "SHOWME Caribbean",
+  "channelUrl": "https://www.youtube.com/@SHOWMECaribbean"
+ },
+ {
+  "id": "2IQmpCXbOmM",
+  "name": "Maho Beach, planes overhead",
+  "place": "Sint Maarten",
+  "country": "SX",
+  "lat": 18.04,
+  "lon": -63.119,
+  "exact": "exact",
+  "cats": [
+   "airport",
+   "coast",
+   "landmark"
+  ],
+  "score": 980,
+  "channel": "Flightradar24",
+  "channelUrl": "https://www.youtube.com/@Flightradar24DotCom"
+ },
+ {
+  "id": "SPj4hMttgJM",
+  "name": "Sandy Ground bay",
+  "place": "Anguilla",
+  "country": "AI",
+  "lat": 18.2,
+  "lon": -63.09,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 860,
+  "channel": "Caribbean Webcams",
+  "channelUrl": "https://www.youtube.com/@caribbeanwebcams212"
+ },
+ {
+  "id": "V_I168MM-ik",
+  "name": "White Bay, Jost Van Dyke",
+  "place": "British Virgin Islands",
+  "country": "VG",
+  "lat": 18.443,
+  "lon": -64.752,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 890,
+  "channel": "Soggy Dollar",
+  "channelUrl": "https://www.youtube.com/@SoggyDollar"
+ },
+ {
+  "id": "Bz9Hkrk1NcY",
+  "name": "Copacabana beach",
+  "place": "Rio de Janeiro",
+  "country": "BR",
+  "lat": -22.986,
+  "lon": -43.189,
+  "exact": "exact",
+  "cats": [
+   "coast",
+   "city",
+   "landmark"
+  ],
+  "score": 980,
+  "channel": "Homes in Rio",
+  "channelUrl": "https://www.youtube.com/@homesinrio3840"
+ },
+ {
+  "id": "XQ9MBlM0kCU",
+  "name": "Avenida Atlântica",
+  "place": "Balneário Camboriú",
+  "country": "BR",
+  "lat": -26.98,
+  "lon": -48.633,
+  "exact": "city",
+  "cats": [
+   "coast",
+   "city"
+  ],
+  "score": 820,
+  "channel": "CLIMA BC Brazil",
+  "channelUrl": "https://www.youtube.com/@climabcbrazil"
+ },
+ {
+  "id": "OwHISWF0o_g",
+  "name": "Guaratuba beach",
+  "place": "Guaratuba",
+  "country": "BR",
+  "lat": -25.8828,
+  "lon": -48.575,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 780,
+  "channel": "Portal da Cidade Guaratuba",
+  "channelUrl": "https://www.youtube.com/@portaldacidadeguaratuba"
+ },
+ {
+  "id": "jKzxWzCk8F0",
+  "name": "Ponta Negra beach",
+  "place": "Natal",
+  "country": "BR",
+  "lat": -5.88,
+  "lon": -35.174,
+  "exact": "exact",
+  "cats": [
+   "coast"
+  ],
+  "score": 860,
+  "channel": "Live Cam Natal",
+  "channelUrl": "https://www.youtube.com/@LiveCamNatal"
+ },
+ {
+  "id": "qM1f082SLHI",
+  "name": "Pitangueiras beach",
+  "place": "Guarujá",
+  "country": "BR",
+  "lat": -23.997,
+  "lon": -46.258,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 820,
+  "channel": "Janelas.tv.br",
+  "channelUrl": "https://www.youtube.com/@JanelasTvBr"
+ },
+ {
+  "id": "ZXioePuiFIw",
+  "name": "Bariloche and Nahuel Huapi",
+  "place": "Bariloche",
+  "country": "AR",
+  "lat": -41.1335,
+  "lon": -71.3103,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "lake"
+  ],
+  "score": 920,
+  "channel": "CLIMA BARILOCHE",
+  "channelUrl": "https://www.youtube.com/@CLIMABARILOCHE"
+ },
+ {
+  "id": "ONhWpU8JbWQ",
+  "name": "San Bernardo beach",
+  "place": "San Bernardo",
+  "country": "AR",
+  "lat": -36.69,
+  "lon": -56.68,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 780,
+  "channel": "Paseos y Turismo",
+  "channelUrl": "https://www.youtube.com/@PaseosyTurismo"
+ },
+ {
+  "id": "5jPpMkg5daM",
+  "name": "Valparaíso port",
+  "place": "Valparaíso",
+  "country": "CL",
+  "lat": -33.0472,
+  "lon": -71.6127,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "city"
+  ],
+  "score": 880,
+  "channel": "Manupuntocl",
+  "channelUrl": "https://www.youtube.com/@Manupuntocl"
+ },
+ {
+  "id": "obYSVVM7RB0",
+  "name": "Playa Chica, Cartagena",
+  "place": "Cartagena",
+  "country": "CO",
+  "lat": 10.4,
+  "lon": -75.55,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 770,
+  "channel": "sanantonioimagen",
+  "channelUrl": "https://www.youtube.com/@sanantonioimagen"
+ },
+ {
+  "id": "MoqbQfOSTF8",
+  "name": "Standish and Strawberry lifts",
+  "place": "Banff",
+  "country": "CA",
+  "lat": 51.078,
+  "lon": -115.776,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "snow"
+  ],
+  "score": 900,
+  "channel": "Banff Sunshine Village",
+  "channelUrl": "https://www.youtube.com/@sunshinevillage"
+ },
+ {
+  "id": "4MK3E9EWDSY",
+  "name": "White Rock pier",
+  "place": "White Rock",
+  "country": "CA",
+  "lat": 49.021,
+  "lon": -122.805,
+  "exact": "exact",
+  "cats": [
+   "coast",
+   "harbor"
+  ],
+  "score": 800,
+  "channel": "COWhiteRock",
+  "channelUrl": "https://www.youtube.com/@COWhiteRock"
+ },
+ {
+  "id": "h_NkY62h7uM",
+  "name": "Port of Québec",
+  "place": "Québec City",
+  "country": "CA",
+  "lat": 46.817,
+  "lon": -71.203,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "river"
+  ],
+  "score": 830,
+  "channel": "Port Quebec",
+  "channelUrl": "https://www.youtube.com/@portqc"
+ },
+ {
+  "id": "GHEmhcWjiTE",
+  "name": "Vancouver harbour",
+  "place": "Vancouver",
+  "country": "CA",
+  "lat": 49.2888,
+  "lon": -123.1111,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "city"
+  ],
+  "score": 920,
+  "channel": "Vancouver Port Live",
+  "channelUrl": "https://www.youtube.com/@vancouverportlive"
+ },
+ {
+  "id": "9mg9PoFEX2U",
+  "name": "Sea otters, Vancouver Aquarium",
+  "place": "Vancouver",
+  "country": "CA",
+  "lat": 49.3005,
+  "lon": -123.1309,
+  "exact": "exact",
+  "cats": [
+   "animals"
+  ],
+  "score": 910,
+  "channel": "Vancouver Aquarium",
+  "channelUrl": "https://www.youtube.com/@VancouverAquarium"
+ },
+ {
+  "id": "QWGYS9IOqYc",
+  "name": "African penguins, Monterey Bay Aquarium",
+  "place": "Monterey",
+  "country": "US",
+  "lat": 36.6183,
+  "lon": -121.9019,
+  "exact": "exact",
+  "cats": [
+   "animals"
+  ],
+  "score": 930,
+  "channel": "Monterey Bay Aquarium",
+  "channelUrl": "https://www.youtube.com/@MontereyBayAquarium"
+ },
+ {
+  "id": "VGnFLdQW39A",
+  "name": "New York streets and skyline",
+  "place": "New York",
+  "country": "US",
+  "lat": 40.758,
+  "lon": -73.9855,
+  "exact": "city",
+  "cats": [
+   "city",
+   "landmark"
+  ],
+  "score": 970,
+  "channel": "FOX 5 New York",
+  "channelUrl": "https://www.youtube.com/@fox5ny"
+ },
+ {
+  "id": "HggWKlZv9yk",
+  "name": "Kīlauea crater",
+  "place": "Hawaii",
+  "country": "US",
+  "lat": 19.4069,
+  "lon": -155.2834,
+  "exact": "exact",
+  "cats": [
+   "volcano",
+   "mountain",
+   "landmark"
+  ],
+  "score": 1000,
+  "channel": "USGS",
+  "channelUrl": "https://www.youtube.com/@usgs"
+ },
+ {
+  "id": "4XYbh4Pegzw",
+  "name": "Trains at Ashland",
+  "place": "Ashland, Virginia",
+  "country": "US",
+  "lat": 37.759,
+  "lon": -77.48,
+  "exact": "exact",
+  "cats": [
+   "trains"
+  ],
+  "score": 850,
+  "channel": "Virtual Railfan",
+  "channelUrl": "https://www.youtube.com/@VirtualRailfan"
+ },
+ {
+  "id": "7xdHH9KMSVk",
+  "name": "Trains at Flagstaff",
+  "place": "Flagstaff, Arizona",
+  "country": "US",
+  "lat": 35.1975,
+  "lon": -111.648,
+  "exact": "exact",
+  "cats": [
+   "trains",
+   "mountain"
+  ],
+  "score": 860,
+  "channel": "Virtual Railfan",
+  "channelUrl": "https://www.youtube.com/@VirtualRailfan"
+ },
+ {
+  "id": "UKtfCDXhCq0",
+  "name": "Myrtle Beach boardwalk",
+  "place": "Myrtle Beach",
+  "country": "US",
+  "lat": 33.6891,
+  "lon": -78.8867,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 840,
+  "channel": "Myrtle Beach Today",
+  "channelUrl": "https://www.youtube.com/@MyrtleBeachToday"
+ },
+ {
+  "id": "NqOmHpwMUxs",
+  "name": "Sea otters and fur seals, Seattle Aquarium",
+  "place": "Seattle",
+  "country": "US",
+  "lat": 47.6074,
+  "lon": -122.343,
+  "exact": "exact",
+  "cats": [
+   "animals"
+  ],
+  "score": 900,
+  "channel": "Seattle Aquarium",
+  "channelUrl": "https://www.youtube.com/@seattleaquarium"
+ },
+ {
+  "id": "1NnJYU17ulc",
+  "name": "Earth from the Space Station",
+  "place": "International Space Station",
+  "country": "US",
+  "lat": 29.5593,
+  "lon": -95.09,
+  "exact": "city",
+  "cats": [
+   "sky",
+   "landmark"
+  ],
+  "score": 1000,
+  "channel": "NASA",
+  "channelUrl": "https://www.youtube.com/@NASA"
+ },
+ {
+  "id": "oxx7MqjhOpw",
+  "name": "Dublin Bay ships",
+  "place": "Dublin",
+  "country": "IE",
+  "lat": 53.345,
+  "lon": -6.19,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "coast"
+  ],
+  "score": 820,
+  "channel": "Dublin Port",
+  "channelUrl": "https://www.youtube.com/@dublinportco"
+ },
+ {
+  "id": "K_ye7QHXosQ",
+  "name": "River Liffey and the city",
+  "place": "Dublin",
+  "country": "IE",
+  "lat": 53.3475,
+  "lon": -6.21,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "city"
+  ],
+  "score": 840,
+  "channel": "Dublin Port",
+  "channelUrl": "https://www.youtube.com/@dublinportco"
+ },
+ {
+  "id": "jy3fkOBIolk",
+  "name": "Poolbeg Lighthouse",
+  "place": "Dublin",
+  "country": "IE",
+  "lat": 53.3423,
+  "lon": -6.1514,
+  "exact": "exact",
+  "cats": [
+   "harbor",
+   "coast",
+   "landmark"
+  ],
+  "score": 850,
+  "channel": "Dublin Port",
+  "channelUrl": "https://www.youtube.com/@dublinportco"
+ },
+ {
+  "id": "P-NlDyi02LM",
+  "name": "London Bridge and the Thames",
+  "place": "London",
+  "country": "GB",
+  "lat": 51.5079,
+  "lon": -0.0877,
+  "exact": "city",
+  "cats": [
+   "city",
+   "river",
+   "landmark"
+  ],
+  "score": 960,
+  "channel": "Beach Life Cams",
+  "channelUrl": "https://www.youtube.com/@BeachLifeCams"
+ },
+ {
+  "id": "83sCcioKwWk",
+  "name": "Tower Bridge",
+  "place": "London",
+  "country": "GB",
+  "lat": 51.5055,
+  "lon": -0.0754,
+  "exact": "exact",
+  "cats": [
+   "landmark",
+   "river",
+   "city"
+  ],
+  "score": 980,
+  "channel": "Beach Life Cams",
+  "channelUrl": "https://www.youtube.com/@BeachLifeCams"
+ },
+ {
+  "id": "Xajlompi7JA",
+  "name": "Stornoway harbour",
+  "place": "Stornoway",
+  "country": "GB",
+  "lat": 58.207,
+  "lon": -6.388,
+  "exact": "city",
+  "cats": [
+   "harbor"
+  ],
+  "score": 800,
+  "channel": "Hebridean Live Cams",
+  "channelUrl": "https://www.youtube.com/@HebrideanLiveCams"
+ },
+ {
+  "id": "aS3PVRZzV50",
+  "name": "Millport, Isle of Cumbrae",
+  "place": "Millport",
+  "country": "GB",
+  "lat": 55.753,
+  "lon": -4.928,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 780,
+  "channel": "Mapes of Millport",
+  "channelUrl": "https://www.youtube.com/@MapesofMillport"
+ },
+ {
+  "id": "0em5XHS8Vkk",
+  "name": "Larne harbour",
+  "place": "Larne",
+  "country": "GB",
+  "lat": 54.85,
+  "lon": -5.798,
+  "exact": "city",
+  "cats": [
+   "harbor"
+  ],
+  "score": 760,
+  "channel": "Larne Live Webcam",
+  "channelUrl": "https://www.youtube.com/@larnelivewebcam"
+ },
+ {
+  "id": "kXD4A9uFHcg",
+  "name": "Grindavík and the lava fields",
+  "place": "Grindavík",
+  "country": "IS",
+  "lat": 63.8424,
+  "lon": -22.4338,
+  "exact": "city",
+  "cats": [
+   "volcano"
+  ],
+  "score": 950,
+  "channel": "RÚV",
+  "channelUrl": "https://www.youtube.com/@ruvohf"
+ },
+ {
+  "id": "6U3WSsDAtEY",
+  "name": "Akureyri",
+  "place": "Akureyri",
+  "country": "IS",
+  "lat": 65.6835,
+  "lon": -18.0878,
+  "exact": "city",
+  "cats": [
+   "city",
+   "snow"
+  ],
+  "score": 840,
+  "channel": "Akureyrarbær",
+  "channelUrl": "https://www.youtube.com/@Akureyri_official"
+ },
+ {
+  "id": "exshoGpNXZk",
+  "name": "Northern lights over Reykjavík",
+  "place": "Reykjavík",
+  "country": "IS",
+  "lat": 64.1546,
+  "lon": -21.95,
+  "exact": "city",
+  "cats": [
+   "sky",
+   "snow"
+  ],
+  "score": 970,
+  "channel": "Aurora Reykjavík The Northern Lights Center",
+  "channelUrl": "https://www.youtube.com/@aurorareykjavik"
+ },
+ {
+  "id": "NKaFizWO6w0",
+  "name": "Hjørundfjorden",
+  "place": "Hjørundfjord",
+  "country": "NO",
+  "lat": 62.2,
+  "lon": 6.45,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "coast"
+  ],
+  "score": 930,
+  "channel": "Live Norway",
+  "channelUrl": "https://www.youtube.com/@LiveNorway"
+ },
+ {
+  "id": "FwkM8B3ZiPQ",
+  "name": "Kråkenes lighthouse",
+  "place": "Vågsøy",
+  "country": "NO",
+  "lat": 62.0342,
+  "lon": 4.9867,
+  "exact": "exact",
+  "cats": [
+   "coast",
+   "landmark"
+  ],
+  "score": 920,
+  "channel": "Live Norway",
+  "channelUrl": "https://www.youtube.com/@LiveNorway"
+ },
+ {
+  "id": "wAdTV6Uc5eA",
+  "name": "Geirangerfjord",
+  "place": "Geiranger",
+  "country": "NO",
+  "lat": 62.1015,
+  "lon": 7.2056,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "coast",
+   "landmark"
+  ],
+  "score": 980,
+  "channel": "Hotel Union Geiranger",
+  "channelUrl": "https://www.youtube.com/@HotelUnionGeiranger"
+ },
+ {
+  "id": "3y7_fkAzzps",
+  "name": "Tromsø, looking south",
+  "place": "Tromsø",
+  "country": "NO",
+  "lat": 69.6492,
+  "lon": 18.9553,
+  "exact": "city",
+  "cats": [
+   "city",
+   "snow",
+   "mountain"
+  ],
+  "score": 920,
+  "channel": "Vervet Tromsø",
+  "channelUrl": "https://www.youtube.com/@VervetTroms"
+ },
+ {
+  "id": "LfY3ThzoXlw",
+  "name": "Santa Claus Village",
+  "place": "Rovaniemi",
+  "country": "FI",
+  "lat": 66.5436,
+  "lon": 25.8473,
+  "exact": "exact",
+  "cats": [
+   "landmark",
+   "snow"
+  ],
+  "score": 970,
+  "channel": "City of Rovaniemi",
+  "channelUrl": "https://www.youtube.com/@CityofRovaniemi"
+ },
+ {
+  "id": "6hPWq2IG08M",
+  "name": "Helsinki West Harbour",
+  "place": "Helsinki",
+  "country": "FI",
+  "lat": 60.153,
+  "lon": 24.917,
+  "exact": "city",
+  "cats": [
+   "harbor"
+  ],
+  "score": 800,
+  "channel": "Port of Helsinki",
+  "channelUrl": "https://www.youtube.com/@PortOfHelsinki"
+ },
+ {
+  "id": "CvOB-Is_yYU",
+  "name": "Helsinki South Harbour",
+  "place": "Helsinki",
+  "country": "FI",
+  "lat": 60.166,
+  "lon": 24.956,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "city"
+  ],
+  "score": 850,
+  "channel": "Port of Helsinki",
+  "channelUrl": "https://www.youtube.com/@PortOfHelsinki"
+ },
+ {
+  "id": "85OM8_W_mag",
+  "name": "Trelleborg harbour",
+  "place": "Trelleborg",
+  "country": "SE",
+  "lat": 55.376,
+  "lon": 13.157,
+  "exact": "city",
+  "cats": [
+   "harbor"
+  ],
+  "score": 760,
+  "channel": "Trelleborgs Kommun",
+  "channelUrl": "https://www.youtube.com/@trelleborgskommun3034"
+ },
+ {
+  "id": "vQ3IGhbe8xk",
+  "name": "Apelviken surf bay",
+  "place": "Varberg",
+  "country": "SE",
+  "lat": 57.087,
+  "lon": 12.25,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 800,
+  "channel": "Destination Apelviken",
+  "channelUrl": "https://www.youtube.com/@apelvikense"
+ },
+ {
+  "id": "0DT9KOvdsTc",
+  "name": "Hvide Sande harbour",
+  "place": "Hvide Sande",
+  "country": "DK",
+  "lat": 56.0,
+  "lon": 8.13,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "coast"
+  ],
+  "score": 780,
+  "channel": "Feriepartner Hvide Sande",
+  "channelUrl": "https://www.youtube.com/@feriepartnerhvidesande"
+ },
+ {
+  "id": "DSVZvGa4ZOw",
+  "name": "Kuressaare",
+  "place": "Saaremaa",
+  "country": "EE",
+  "lat": 58.2481,
+  "lon": 22.5039,
+  "exact": "city",
+  "cats": [
+   "city"
+  ],
+  "score": 740,
+  "channel": "Saarte Hääl",
+  "channelUrl": "https://www.youtube.com/@saarte-haal"
+ },
+ {
+  "id": "S0oEvktgur4",
+  "name": "White stork nest",
+  "place": "Tukums",
+  "country": "LV",
+  "lat": 56.967,
+  "lon": 23.153,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 820,
+  "channel": "Latvijas Dabas fonds",
+  "channelUrl": "https://www.youtube.com/@LatvijasDabasfondsOnline"
+ },
+ {
+  "id": "OmyDLXvaus4",
+  "name": "Hamburg harbour from the Michel",
+  "place": "Hamburg",
+  "country": "DE",
+  "lat": 53.5484,
+  "lon": 9.9787,
+  "exact": "exact",
+  "cats": [
+   "harbor",
+   "city",
+   "landmark"
+  ],
+  "score": 900,
+  "channel": "livespotting",
+  "channelUrl": "https://www.youtube.com/@Livespotting"
+ },
+ {
+  "id": "EYdVPJ_wvHo",
+  "name": "Warnemünde lighthouse",
+  "place": "Rostock",
+  "country": "DE",
+  "lat": 54.1815,
+  "lon": 12.0857,
+  "exact": "exact",
+  "cats": [
+   "harbor",
+   "coast",
+   "landmark"
+  ],
+  "score": 860,
+  "channel": "livespotting",
+  "channelUrl": "https://www.youtube.com/@Livespotting"
+ },
+ {
+  "id": "uQWQXu15Qdg",
+  "name": "Laboe and the Kiel Fjord",
+  "place": "Laboe",
+  "country": "DE",
+  "lat": 54.412,
+  "lon": 10.231,
+  "exact": "exact",
+  "cats": [
+   "harbor",
+   "coast"
+  ],
+  "score": 820,
+  "channel": "Deutscher Marinebund",
+  "channelUrl": "https://www.youtube.com/@Deutscher_Marinebund"
+ },
+ {
+  "id": "jDF264Bg1_c",
+  "name": "Hoek van Holland beach",
+  "place": "Hoek van Holland",
+  "country": "NL",
+  "lat": 51.98,
+  "lon": 4.12,
+  "exact": "city",
+  "cats": [
+   "coast",
+   "harbor"
+  ],
+  "score": 820,
+  "channel": "Strandweer.nu",
+  "channelUrl": "https://www.youtube.com/@Strandweernu"
+ },
+ {
+  "id": "-3SMlcFv7II",
+  "name": "Blankenberge beach",
+  "place": "Blankenberge",
+  "country": "BE",
+  "lat": 51.318,
+  "lon": 3.127,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 790,
+  "channel": "Visit Blankenberge",
+  "channelUrl": "https://www.youtube.com/@visitblankenberge"
+ },
+ {
+  "id": "J0B1L5OXxtU",
+  "name": "Les Sables-d'Olonne",
+  "place": "Les Sables-d'Olonne",
+  "country": "FR",
+  "lat": 46.496,
+  "lon": -1.783,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 850,
+  "channel": "Les Sables d'Olonne",
+  "channelUrl": "https://www.youtube.com/@LesSablesdOlonne-Tourisme"
+ },
+ {
+  "id": "VNOV8KgGR0c",
+  "name": "Saint-Malo beach",
+  "place": "Saint-Malo",
+  "country": "FR",
+  "lat": 48.655,
+  "lon": -2.005,
+  "exact": "city",
+  "cats": [
+   "coast",
+   "landmark"
+  ],
+  "score": 910,
+  "channel": "🔴 Webcam Saint-Malo - Les Thermes Marins",
+  "channelUrl": "https://www.youtube.com/@WebcamSaint-Malo-LesThermesMar"
+ },
+ {
+  "id": "y3sMI1HtZfE",
+  "name": "Bessières Bridge",
+  "place": "Lausanne",
+  "country": "CH",
+  "lat": 46.523,
+  "lon": 6.636,
+  "exact": "exact",
+  "cats": [
+   "city"
+  ],
+  "score": 780,
+  "channel": "VilleLausanne",
+  "channelUrl": "https://www.youtube.com/@CommuneLausanne"
+ },
+ {
+  "id": "9ljoXhTxjag",
+  "name": "Verbier slopes",
+  "place": "Verbier",
+  "country": "CH",
+  "lat": 46.096,
+  "lon": 7.2286,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "snow"
+  ],
+  "score": 910,
+  "channel": "Verbier",
+  "channelUrl": "https://www.youtube.com/@VerbierResorts"
+ },
+ {
+  "id": "ALZU0HGq-1c",
+  "name": "St. Moritz from Suvretta House",
+  "place": "St. Moritz",
+  "country": "CH",
+  "lat": 46.4908,
+  "lon": 9.8355,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "snow"
+  ],
+  "score": 900,
+  "channel": "Suvretta House",
+  "channelUrl": "https://www.youtube.com/@suvrettahouse"
+ },
+ {
+  "id": "QIt1FaDMnQc",
+  "name": "Lucerne and the lake",
+  "place": "Lucerne",
+  "country": "CH",
+  "lat": 47.0502,
+  "lon": 8.3093,
+  "exact": "city",
+  "cats": [
+   "city",
+   "lake",
+   "landmark"
+  ],
+  "score": 920,
+  "channel": "Tele1 - Zentralschweizer Fernsehen",
+  "channelUrl": "https://www.youtube.com/@Tele1AG"
+ },
+ {
+  "id": "a_ll9NvZqaY",
+  "name": "Carinthia panorama",
+  "place": "Carinthia",
+  "country": "AT",
+  "lat": 46.6247,
+  "lon": 14.3053,
+  "exact": "city",
+  "cats": [
+   "mountain"
+  ],
+  "score": 840,
+  "channel": "PanoCloud",
+  "channelUrl": "https://www.youtube.com/@PanoCloud"
+ },
+ {
+  "id": "r8N6IsoIkTk",
+  "name": "Grand Canal",
+  "place": "Venice",
+  "country": "IT",
+  "lat": 45.438,
+  "lon": 12.332,
+  "exact": "city",
+  "cats": [
+   "city",
+   "landmark"
+  ],
+  "score": 1000,
+  "channel": "I Love You Venice",
+  "channelUrl": "https://www.youtube.com/@iloveyouvenice"
+ },
+ {
+  "id": "7-XBRpKSv4Q",
+  "name": "St. Mark's Basin",
+  "place": "Venice",
+  "country": "IT",
+  "lat": 45.433,
+  "lon": 12.342,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "landmark",
+   "city"
+  ],
+  "score": 980,
+  "channel": "I Love You Venice",
+  "channelUrl": "https://www.youtube.com/@iloveyouvenice"
+ },
+ {
+  "id": "k7MQRh-aarU",
+  "name": "Walled town of Cittadella",
+  "place": "Cittadella",
+  "country": "IT",
+  "lat": 45.6486,
+  "lon": 11.7836,
+  "exact": "city",
+  "cats": [
+   "city",
+   "landmark"
+  ],
+  "score": 790,
+  "channel": "Comune di Cittadella",
+  "channelUrl": "https://www.youtube.com/@comunedicittadella7135"
+ },
+ {
+  "id": "gXm3PGF4z0s",
+  "name": "St. Peter's dome",
+  "place": "Rome",
+  "country": "IT",
+  "lat": 41.907,
+  "lon": 12.46,
+  "exact": "city",
+  "cats": [
+   "landmark",
+   "city"
+  ],
+  "score": 960,
+  "channel": "Webcam Italia",
+  "channelUrl": "https://www.youtube.com/@Webcam-Italia"
+ },
+ {
+  "id": "e-XAP9U6lX0",
+  "name": "Menaggio, Lake Como",
+  "place": "Menaggio",
+  "country": "IT",
+  "lat": 46.021,
+  "lon": 9.239,
+  "exact": "city",
+  "cats": [
+   "lake",
+   "city"
+  ],
+  "score": 880,
+  "channel": "Como Cam",
+  "channelUrl": "https://www.youtube.com/@como_cam"
+ },
+ {
+  "id": "5ka3YhVZgME",
+  "name": "Basilica of St. Francis",
+  "place": "Assisi",
+  "country": "IT",
+  "lat": 43.075,
+  "lon": 12.6056,
+  "exact": "exact",
+  "cats": [
+   "landmark"
+  ],
+  "score": 880,
+  "channel": "Umbria Webcam",
+  "channelUrl": "https://www.youtube.com/@UmbriaWebcam"
+ },
+ {
+  "id": "18PW_-587ag",
+  "name": "Isola Bella",
+  "place": "Taormina",
+  "country": "IT",
+  "lat": 37.851,
+  "lon": 15.301,
+  "exact": "exact",
+  "cats": [
+   "coast",
+   "landmark"
+  ],
+  "score": 940,
+  "channel": "Cohen House Taormina",
+  "channelUrl": "https://www.youtube.com/@cohenhousetaormina"
+ },
+ {
+  "id": "luj-VHeqNF8",
+  "name": "Sorrento and the bay",
+  "place": "Sorrento",
+  "country": "IT",
+  "lat": 40.6263,
+  "lon": 14.3758,
+  "exact": "city",
+  "cats": [
+   "coast",
+   "city"
+  ],
+  "score": 930,
+  "channel": "Vista 247: Sorrento",
+  "channelUrl": "https://www.youtube.com/@Vista247Sorrento"
+ },
+ {
+  "id": "VM61M-y3WoA",
+  "name": "Guardamar town square",
+  "place": "Guardamar del Segura",
+  "country": "ES",
+  "lat": 38.0898,
+  "lon": -0.6556,
+  "exact": "city",
+  "cats": [
+   "city"
+  ],
+  "score": 740,
+  "channel": "GuardamarAyto",
+  "channelUrl": "https://www.youtube.com/@GuardamarAyto"
+ },
+ {
+  "id": "W9DP0Je5rKU",
+  "name": "Platja de l'Alguer",
+  "place": "L'Ametlla de Mar",
+  "country": "ES",
+  "lat": 40.883,
+  "lon": 0.802,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 800,
+  "channel": "Turisme L'Ametlla de Mar",
+  "channelUrl": "https://www.youtube.com/@TurismeLAmetlladeMar"
+ },
+ {
+  "id": "Aw57g9KRPFk",
+  "name": "Playa del Bajondillo",
+  "place": "Torremolinos",
+  "country": "ES",
+  "lat": 36.622,
+  "lon": -4.492,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 850,
+  "channel": "meteo365es",
+  "channelUrl": "https://www.youtube.com/@meteo365es"
+ },
+ {
+  "id": "AAlo3eCPVbk",
+  "name": "Lanzarote Airport",
+  "place": "Lanzarote",
+  "country": "ES",
+  "lat": 28.9455,
+  "lon": -13.6052,
+  "exact": "exact",
+  "cats": [
+   "airport",
+   "coast"
+  ],
+  "score": 860,
+  "channel": "LanzaroteWebcam",
+  "channelUrl": "https://www.youtube.com/@LanzaroteWebcam"
+ },
+ {
+  "id": "1_1svopiuqg",
+  "name": "Madeira Airport",
+  "place": "Madeira",
+  "country": "PT",
+  "lat": 32.6979,
+  "lon": -16.7745,
+  "exact": "exact",
+  "cats": [
+   "airport",
+   "coast"
+  ],
+  "score": 920,
+  "channel": "Madeira-Web",
+  "channelUrl": "https://www.youtube.com/@MadeiraWebLive"
+ },
+ {
+  "id": "ZNf42SF9lXM",
+  "name": "Praia Formosa",
+  "place": "Funchal",
+  "country": "PT",
+  "lat": 32.639,
+  "lon": -16.946,
+  "exact": "exact",
+  "cats": [
+   "coast"
+  ],
+  "score": 850,
+  "channel": "Madeira-Web Beaches",
+  "channelUrl": "https://www.youtube.com/@MadeiraWebBeachesLive"
+ },
+ {
+  "id": "oDbKeeojgyk",
+  "name": "Costa da Caparica surf",
+  "place": "Almada",
+  "country": "PT",
+  "lat": 38.644,
+  "lon": -9.236,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 850,
+  "channel": "Playocean",
+  "channelUrl": "https://www.youtube.com/@PlayoceanLive"
+ },
+ {
+  "id": "PLFQoOXjjmI",
+  "name": "Patitiri port",
+  "place": "Alonissos",
+  "country": "GR",
+  "lat": 39.144,
+  "lon": 23.865,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "coast"
+  ],
+  "score": 850,
+  "channel": "Δήμος Αλοννήσου",
+  "channelUrl": "https://www.youtube.com/@%CE%94%CE%AE%CE%BC%CE%BF%CF%82%CE%91%CE%BB%CE%BF%CE%BD%CE%BD%CE%AE%CF%83%CE%BF%CF%85"
+ },
+ {
+  "id": "tqICY0w4Ndw",
+  "name": "Kapsali bay",
+  "place": "Kythera",
+  "country": "GR",
+  "lat": 36.139,
+  "lon": 22.999,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "coast"
+  ],
+  "score": 870,
+  "channel": "Visit Kythera",
+  "channelUrl": "https://www.youtube.com/@Visitkythera"
+ },
+ {
+  "id": "PAK2GoHG7Hs",
+  "name": "Tinos port",
+  "place": "Tinos",
+  "country": "GR",
+  "lat": 37.539,
+  "lon": 25.162,
+  "exact": "city",
+  "cats": [
+   "harbor"
+  ],
+  "score": 830,
+  "channel": "Tinos Web Tv",
+  "channelUrl": "https://www.youtube.com/@tinoswebtv"
+ },
+ {
+  "id": "kpyEOpLmXUk",
+  "name": "Kallithea beach",
+  "place": "Rhodes",
+  "country": "GR",
+  "lat": 36.4341,
+  "lon": 28.2176,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 830,
+  "channel": "Rodos Palladium Leisure & Wellness",
+  "channelUrl": "https://www.youtube.com/@RodosPalladium"
+ },
+ {
+  "id": "OIQtzaaslEY",
+  "name": "Grand Harbour",
+  "place": "Valletta",
+  "country": "MT",
+  "lat": 35.895,
+  "lon": 14.517,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "landmark"
+  ],
+  "score": 930,
+  "channel": "Grand Harbour Live",
+  "channelUrl": "https://www.youtube.com/@GrandHarbourLive"
+ },
+ {
+  "id": "jH43yXDmclA",
+  "name": "Hvar harbour",
+  "place": "Hvar",
+  "country": "HR",
+  "lat": 43.1729,
+  "lon": 16.4412,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "coast"
+  ],
+  "score": 920,
+  "channel": "Hvar Live",
+  "channelUrl": "https://www.youtube.com/@HvarLive"
+ },
+ {
+  "id": "-Huu1iNTpfk",
+  "name": "Kranjska Gora",
+  "place": "Kranjska Gora",
+  "country": "SI",
+  "lat": 46.4845,
+  "lon": 13.7857,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "snow"
+  ],
+  "score": 850,
+  "channel": "Kranjska Gora",
+  "channelUrl": "https://www.youtube.com/@KranjskaGoraSi"
+ },
+ {
+  "id": "77yKd4QyWR4",
+  "name": "Lake Jasna",
+  "place": "Kranjska Gora",
+  "country": "SI",
+  "lat": 46.473,
+  "lon": 13.783,
+  "exact": "exact",
+  "cats": [
+   "lake",
+   "mountain"
+  ],
+  "score": 930,
+  "channel": "Kranjska Gora",
+  "channelUrl": "https://www.youtube.com/@KranjskaGoraSi"
+ },
+ {
+  "id": "tmlE1ct0cYk",
+  "name": "Prague main station",
+  "place": "Prague",
+  "country": "CZ",
+  "lat": 50.083,
+  "lon": 14.436,
+  "exact": "exact",
+  "cats": [
+   "trains",
+   "city"
+  ],
+  "score": 850,
+  "channel": "SlowTV",
+  "channelUrl": "https://www.youtube.com/@SlowTVLive"
+ },
+ {
+  "id": "GeGeBwc1tm4",
+  "name": "Piwniczna-Zdrój square",
+  "place": "Piwniczna-Zdrój",
+  "country": "PL",
+  "lat": 49.44,
+  "lon": 20.715,
+  "exact": "city",
+  "cats": [
+   "city"
+  ],
+  "score": 730,
+  "channel": "Miasto i Gmina Piwniczna-Zdrój",
+  "channelUrl": "https://www.youtube.com/@MiastoPiwnicznaZdr%C3%B3j"
+ },
+ {
+  "id": "i3kmj2b8zkA",
+  "name": "Elephants at Budapest Zoo",
+  "place": "Budapest",
+  "country": "HU",
+  "lat": 47.5186,
+  "lon": 19.0785,
+  "exact": "exact",
+  "cats": [
+   "animals"
+  ],
+  "score": 860,
+  "channel": "Budapesti Állatkert",
+  "channelUrl": "https://www.youtube.com/@budapestiallatkert24"
+ },
+ {
+  "id": "HKVZx5EdnIs",
+  "name": "Dobó Square",
+  "place": "Eger",
+  "country": "HU",
+  "lat": 47.903,
+  "lon": 20.377,
+  "exact": "exact",
+  "cats": [
+   "city"
+  ],
+  "score": 780,
+  "channel": "Önkormányzat EGER",
+  "channelUrl": "https://www.youtube.com/@onkormanyzateger4312"
+ },
+ {
+  "id": "LwVRtycuJaU",
+  "name": "Union Square",
+  "place": "Cluj-Napoca",
+  "country": "RO",
+  "lat": 46.7695,
+  "lon": 23.5899,
+  "exact": "exact",
+  "cats": [
+   "city"
+  ],
+  "score": 790,
+  "channel": "Primaria Cluj-Napoca",
+  "channelUrl": "https://www.youtube.com/@primariaclujnapoca_info"
+ },
+ {
+  "id": "uz7EnXT_MLw",
+  "name": "Mamaia beach",
+  "place": "Constanța",
+  "country": "RO",
+  "lat": 44.25,
+  "lon": 28.62,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 800,
+  "channel": "Webcam Romania",
+  "channelUrl": "https://www.youtube.com/@WebcamRomaniaro"
+ },
+ {
+  "id": "pkkyK8nhIYA",
+  "name": "Borovets ski resort",
+  "place": "Borovets",
+  "country": "BG",
+  "lat": 42.2669,
+  "lon": 23.606,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "snow"
+  ],
+  "score": 830,
+  "channel": "Bulgaria-Hotels.com",
+  "channelUrl": "https://www.youtube.com/@Bulgaria-Hotelscom"
+ },
+ {
+  "id": "XsOU8JnEpNM",
+  "name": "Waterhole at ol Donyo",
+  "place": "Chyulu Hills",
+  "country": "KE",
+  "lat": -2.58,
+  "lon": 37.85,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 930,
+  "channel": "Africam",
+  "channelUrl": "https://www.youtube.com/@Africamvideos"
+ },
+ {
+  "id": "lPVH-2QMgtk",
+  "name": "Waterhole below Kilimanjaro",
+  "place": "Chyulu Hills",
+  "country": "KE",
+  "lat": -2.75,
+  "lon": 37.9,
+  "exact": "city",
+  "cats": [
+   "animals",
+   "mountain"
+  ],
+  "score": 950,
+  "channel": "Africam",
+  "channelUrl": "https://www.youtube.com/@Africamvideos"
+ },
+ {
+  "id": "Njur5IV7icE",
+  "name": "Maasai Mara from Angama",
+  "place": "Maasai Mara",
+  "country": "KE",
+  "lat": -1.27,
+  "lon": 34.98,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 950,
+  "channel": "Africam",
+  "channelUrl": "https://www.youtube.com/@Africamvideos"
+ },
+ {
+  "id": "xXZqU5vnEug",
+  "name": "Maasai Mara safari",
+  "place": "Maasai Mara",
+  "country": "KE",
+  "lat": -1.5,
+  "lon": 35.15,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 940,
+  "channel": "Bushtops Safaris",
+  "channelUrl": "https://www.youtube.com/@Bushtops"
+ },
+ {
+  "id": "AeMUdOPFcXI",
+  "name": "Okaukuejo waterhole",
+  "place": "Etosha",
+  "country": "NA",
+  "lat": -19.18,
+  "lon": 15.917,
+  "exact": "exact",
+  "cats": [
+   "animals"
+  ],
+  "score": 970,
+  "channel": "NamibiaCam",
+  "channelUrl": "https://www.youtube.com/@NamibiaCam"
+ },
+ {
+  "id": "ydYDqZQpim8",
+  "name": "Waterhole in the Namib Desert",
+  "place": "Namib Desert",
+  "country": "NA",
+  "lat": -24.0,
+  "lon": 15.8,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 980,
+  "channel": "NamibiaCam",
+  "channelUrl": "https://www.youtube.com/@NamibiaCam"
+ },
+ {
+  "id": "JMMoRwYo5kE",
+  "name": "Okaukuejo resort waterhole",
+  "place": "Etosha",
+  "country": "NA",
+  "lat": -19.18,
+  "lon": 15.917,
+  "exact": "exact",
+  "cats": [
+   "animals"
+  ],
+  "score": 880,
+  "channel": "Namibia Wildlife Resorts",
+  "channelUrl": "https://www.youtube.com/@nwr-namibia"
+ },
+ {
+  "id": "Dgm3RMVy-OY",
+  "name": "Swakopmund lighthouse and beach",
+  "place": "Swakopmund",
+  "country": "NA",
+  "lat": -22.675,
+  "lon": 14.524,
+  "exact": "city",
+  "cats": [
+   "coast"
+  ],
+  "score": 860,
+  "channel": "Namibia LiveStream | Discover Namibia",
+  "channelUrl": "https://www.youtube.com/@NamibiaWild"
+ },
+ {
+  "id": "Cq2qCph6Lx8",
+  "name": "Rosie's Pan",
+  "place": "Greater Kruger",
+  "country": "ZA",
+  "lat": -24.3,
+  "lon": 31.4,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 940,
+  "channel": "Africam",
+  "channelUrl": "https://www.youtube.com/@Africamvideos"
+ },
+ {
+  "id": "4xaPISwTpJ8",
+  "name": "Djuma waterhole",
+  "place": "Greater Kruger",
+  "country": "ZA",
+  "lat": -24.78,
+  "lon": 31.51,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 930,
+  "channel": "Djuma Cam",
+  "channelUrl": "https://www.youtube.com/@djumacam"
+ },
+ {
+  "id": "7rdk79WCsQs",
+  "name": "Supertubes, Jeffreys Bay",
+  "place": "Jeffreys Bay",
+  "country": "ZA",
+  "lat": -34.033,
+  "lon": 24.932,
+  "exact": "exact",
+  "cats": [
+   "coast"
+  ],
+  "score": 890,
+  "channel": "SA Webcams",
+  "channelUrl": "https://www.youtube.com/@SAWebcams"
+ },
+ {
+  "id": "vOLCjL4kv-w",
+  "name": "Table Mountain across the bay",
+  "place": "Cape Town",
+  "country": "ZA",
+  "lat": -33.807,
+  "lon": 18.466,
+  "exact": "city",
+  "cats": [
+   "mountain",
+   "coast",
+   "landmark"
+  ],
+  "score": 970,
+  "channel": "Table Mountain Live Stream",
+  "channelUrl": "https://www.youtube.com/@TableMountainLiveStream"
+ },
+ {
+  "id": "UW_FLGAy6sY",
+  "name": "Muizenberg beach",
+  "place": "Cape Town",
+  "country": "ZA",
+  "lat": -34.108,
+  "lon": 18.47,
+  "exact": "exact",
+  "cats": [
+   "coast"
+  ],
+  "score": 870,
+  "channel": "REEF SOUTH AFRICA",
+  "channelUrl": "https://www.youtube.com/@Reef-SA"
+ },
+ {
+  "id": "NiwrvhQIHIo",
+  "name": "Penguins at Stony Point",
+  "place": "Betty's Bay",
+  "country": "ZA",
+  "lat": -34.372,
+  "lon": 18.892,
+  "exact": "exact",
+  "cats": [
+   "animals",
+   "coast"
+  ],
+  "score": 960,
+  "channel": "Africam Conservation",
+  "channelUrl": "https://www.youtube.com/@AfricamConservation"
+ },
+ {
+  "id": "EdDdTrahHjI",
+  "name": "Senyati waterhole",
+  "place": "Chobe",
+  "country": "BW",
+  "lat": -17.83,
+  "lon": 25.23,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 940,
+  "channel": "Africam",
+  "channelUrl": "https://www.youtube.com/@Africamvideos"
+ },
+ {
+  "id": "ljLeMq_KXpY",
+  "name": "The Hide waterhole",
+  "place": "Hwange",
+  "country": "ZW",
+  "lat": -18.8469,
+  "lon": 27.0653,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 930,
+  "channel": "Africam",
+  "channelUrl": "https://www.youtube.com/@Africamvideos"
+ },
+ {
+  "id": "EbdnE0I_Aoo",
+  "name": "Tarangire waterhole",
+  "place": "Tarangire",
+  "country": "TZ",
+  "lat": -3.85,
+  "lon": 36.0,
+  "exact": "city",
+  "cats": [
+   "animals"
+  ],
+  "score": 930,
+  "channel": "Africam",
+  "channelUrl": "https://www.youtube.com/@Africamvideos"
+ },
+ {
+  "id": "6FLSjlQhiKo",
+  "name": "Harbour Bridge and Opera House",
+  "place": "Sydney",
+  "country": "AU",
+  "lat": -33.8568,
+  "lon": 151.2153,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "landmark",
+   "city"
+  ],
+  "score": 1000,
+  "channel": "Sydney Harbour LIVE",
+  "channelUrl": "https://www.youtube.com/@SydneyHarbourLIVE"
+ },
+ {
+  "id": "5uZa3-RMFos",
+  "name": "Sydney Harbour",
+  "place": "Sydney",
+  "country": "AU",
+  "lat": -33.8523,
+  "lon": 151.2108,
+  "exact": "city",
+  "cats": [
+   "harbor",
+   "city"
+  ],
+  "score": 900,
+  "channel": "WebcamSydney",
+  "channelUrl": "https://www.youtube.com/@webcamsydney"
+ },
+ {
+  "id": "dypAtzvl24s",
+  "name": "Newcastle harbour",
+  "place": "Newcastle",
+  "country": "AU",
+  "lat": -32.92,
+  "lon": 151.78,
+  "exact": "city",
+  "cats": [
+   "harbor"
+  ],
+  "score": 790,
+  "channel": "Port of Newcastle",
+  "channelUrl": "https://www.youtube.com/@portofnewcastle"
+ },
+ {
+  "id": "H3W5vZbp0Yc",
+  "name": "Adelaide Airport, runway 23",
+  "place": "Adelaide",
+  "country": "AU",
+  "lat": -34.945,
+  "lon": 138.531,
+  "exact": "exact",
+  "cats": [
+   "airport"
+  ],
+  "score": 800,
+  "channel": "Adelaide Airport Limited",
+  "channelUrl": "https://www.youtube.com/@AdelaideAirportADL"
+ },
+ {
+  "id": "7EqdsR1KAq0",
+  "name": "Airlie Beach and the Whitsundays",
+  "place": "Airlie Beach",
+  "country": "AU",
+  "lat": -20.2675,
+  "lon": 148.718,
+  "exact": "city",
+  "cats": [
+   "coast",
+   "harbor"
+  ],
+  "score": 890,
+  "channel": "Whitsunday Reflections",
+  "channelUrl": "https://www.youtube.com/@WhitsundayReflections"
+ },
+ {
+  "id": "wVtzYZkjQS8",
+  "name": "Viaduct Harbour",
+  "place": "Auckland",
+  "country": "NZ",
+  "lat": -36.842,
+  "lon": 174.762,
+  "exact": "exact",
+  "cats": [
+   "harbor",
+   "city"
+  ],
+  "score": 900,
+  "channel": "Auckland Viaduct View",
+  "channelUrl": "https://www.youtube.com/@aucklandviaduct"
+ },
+ {
+  "id": "v7xySvhug0Y",
+  "name": "Wellington Airport",
+  "place": "Wellington",
+  "country": "NZ",
+  "lat": -41.3272,
+  "lon": 174.8053,
+  "exact": "exact",
+  "cats": [
+   "airport"
+  ],
+  "score": 860,
+  "channel": "Camview NZ",
+  "channelUrl": "https://www.youtube.com/@camviewnz"
+ },
+ {
+  "id": "7V_7mzwjZaE",
+  "name": "Little penguins, Ōamaru",
+  "place": "Ōamaru",
+  "country": "NZ",
+  "lat": -45.11,
+  "lon": 170.98,
+  "exact": "exact",
+  "cats": [
+   "animals"
+  ],
+  "score": 920,
+  "channel": "Ōamaru Penguins",
+  "channelUrl": "https://www.youtube.com/@%C5%8CamaruPenguin"
+ },
+ {
+  "id": "t0nYqriNf-w",
+  "name": "Castlepoint lighthouse",
+  "place": "Castlepoint",
+  "country": "NZ",
+  "lat": -40.901,
+  "lon": 176.231,
+  "exact": "exact",
+  "cats": [
+   "coast",
+   "landmark"
+  ],
+  "score": 900,
+  "channel": "Castlepoint Lighthouse",
+  "channelUrl": "https://www.youtube.com/@CastlepointLighthouse"
+ }
+]

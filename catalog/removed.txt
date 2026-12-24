@@ -1,0 +1,1 @@
+# One camera id per line (for example cal:7:i1099mapleave). It disappears from the app with the next check.

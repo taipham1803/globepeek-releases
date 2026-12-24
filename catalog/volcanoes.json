@@ -1,0 +1,106 @@
+[
+ {
+  "cam": "V1cam",
+  "name": "Halemaʻumaʻu, west vent",
+  "place": "Kīlauea",
+  "lat": 19.4094,
+  "lon": -155.2917,
+  "score": 980
+ },
+ {
+  "cam": "V2cam",
+  "name": "Halemaʻumaʻu from the east rim",
+  "place": "Kīlauea",
+  "lat": 19.4072,
+  "lon": -155.272,
+  "score": 950
+ },
+ {
+  "cam": "V3cam",
+  "name": "Halemaʻumaʻu, south view",
+  "place": "Kīlauea",
+  "lat": 19.399,
+  "lon": -155.285,
+  "score": 940
+ },
+ {
+  "cam": "KWcam",
+  "name": "Halemaʻumaʻu from the west rim",
+  "place": "Kīlauea",
+  "lat": 19.4098,
+  "lon": -155.2925,
+  "score": 930
+ },
+ {
+  "cam": "F1cam",
+  "name": "Halemaʻumaʻu, heat camera",
+  "place": "Kīlauea",
+  "lat": 19.4098,
+  "lon": -155.2925,
+  "score": 900
+ },
+ {
+  "cam": "S2cam",
+  "name": "Halemaʻumaʻu, looking west",
+  "place": "Kīlauea",
+  "lat": 19.404,
+  "lon": -155.27,
+  "score": 880
+ },
+ {
+  "cam": "K2cam",
+  "name": "Kīlauea caldera from Uēkahuna",
+  "place": "Kīlauea",
+  "lat": 19.42,
+  "lon": -155.288,
+  "score": 930
+ },
+ {
+  "cam": "MITDcam",
+  "name": "Kīlauea's southwest rift zone",
+  "place": "Kīlauea",
+  "lat": 19.36,
+  "lon": -155.32,
+  "score": 760
+ },
+ {
+  "cam": "MUcam",
+  "name": "Maunaulu",
+  "place": "Kīlauea east rift",
+  "lat": 19.3667,
+  "lon": -155.202,
+  "score": 780
+ },
+ {
+  "cam": "MLcam",
+  "name": "Mokuʻāweoweo caldera, Mauna Loa",
+  "place": "Mauna Loa",
+  "lat": 19.486,
+  "lon": -155.603,
+  "score": 900
+ },
+ {
+  "cam": "HLcam",
+  "name": "Mauna Loa from Hualālai",
+  "place": "Hualālai",
+  "lat": 19.689,
+  "lon": -155.865,
+  "score": 860
+ },
+ {
+  "cam": "M2cam",
+  "name": "Mauna Loa's southwest rift, middle",
+  "place": "Mauna Loa",
+  "lat": 19.27,
+  "lon": -155.76,
+  "score": 740
+ },
+ {
+  "cam": "M3cam",
+  "name": "Mauna Loa's southwest rift, upper",
+  "place": "Mauna Loa",
+  "lat": 19.4,
+  "lon": -155.67,
+  "score": 760
+ }
+]
