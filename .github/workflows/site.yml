@@ -16,7 +16,8 @@ jobs:
       # The feeds of the run before, for a source that does not answer today.
       - uses: actions/cache@v4
         with: { path: catalog/raw/feeds, key: "feeds-${{ github.run_id }}", restore-keys: feeds- }
-      - run: gunzip -kf catalog/raw/*.gz && node --max-old-space-size=6000 catalog/nightly.mjs site ${{ github.event.schedule == '41 8,14,20 * * *' && 'status' || 'full' }}
+      - env: { TFL_APP_KEY: "${{ secrets.TFL_APP_KEY }}" }
+        run: gunzip -kf catalog/raw/*.gz && node --max-old-space-size=6000 catalog/nightly.mjs site ${{ github.event.schedule == '41 8,14,20 * * *' && 'status' || 'full' }}
       # A small weekly commit keeps GitHub from switching the nightly run off.
       - if: github.event.schedule == '41 2 * * *'
         run: |

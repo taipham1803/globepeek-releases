@@ -5,18 +5,24 @@ import path from 'node:path';
 import { readers, clean } from './sources.mjs';
 
 const feeds = () => Object.values(readers).flatMap((r) => Object.entries(r.feeds)).filter(([, u]) => u !== 'content');
+// London wants its users registered; the key is a secret of the public repo and never in a file or in the log.
+const secrets = () => ({ 'tfl.json': ['app_key', process.env.TFL_APP_KEY?.trim()] });
+const withKey = (url, [name, key] = []) => { if (!key) return url; const u = new URL(url); u.searchParams.set(name, key); return u; };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function fetchFeeds(dir, { offline = false, pause = [5e3, 25e3], jobs = feeds() } = {}) {
+export async function fetchFeeds(dir, { offline = false, pause = [5e3, 25e3], jobs = feeds(), keys = secrets() } = {}) {
   fs.mkdirSync(dir, { recursive: true });
   if (offline) return;
   await Promise.all(jobs.map(async ([file, url]) => {
+    const keyed = !!keys[file]?.[1];
     for (let i = 0; i < 3; i++) {
       try {
-        const r = await fetch(url, { headers: { 'user-agent': 'camera-catalog/1.0', 'accept-encoding': 'gzip' }, signal: AbortSignal.timeout(90000) });
+        // The last try goes without the key: a key that was refused must not cost a whole city.
+        const r = await fetch(i < 2 ? withKey(url, keys[file]) : url, { headers: { 'user-agent': 'camera-catalog/1.0', 'accept-encoding': 'gzip' }, signal: AbortSignal.timeout(90000) });
         const b = Buffer.from(await r.arrayBuffer());
         if (!r.ok || b.length <= 500) throw new Error(`status ${r.status}, ${b.length} bytes`);
         if (/json$/.test(file)) JSON.parse(decode(b)); // half a file must not replace a whole one
+        if (keyed) console.log(i < 2 ? `${file}: fetched with its key` : `::warning::${file}: its key was refused, fetched without`);
         return fs.writeFileSync(path.join(dir, file), b);
       } catch (e) {
         if (i < 2) await sleep(pause[i]);
