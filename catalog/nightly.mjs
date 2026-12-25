@@ -3,7 +3,7 @@
 // If anything looks wrong, what is already online stays.
 import fs from 'node:fs';
 import path from 'node:path';
-import { fetchFeeds, records } from './collect.mjs';
+import { fetchFeeds, lost, records } from './collect.mjs';
 import { checkAll, twins } from './health.mjs';
 globalThis.fs = fs; // the wasm builder reads and writes through it
 
@@ -57,6 +57,8 @@ try {
     const v = JSON.parse(read(`${here}/new/version.json`));
     const old = await fetch(ONLINE + 'version.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
     if (v.cameras < 3000 || v.countries < 20 || (old && v.cameras < old.cameras * 0.6)) throw new Error(`suspicious list: ${JSON.stringify(v)}`);
+    const gone = lost(old?.sources, v.sources, sources);
+    if (gone.length) throw new Error(`lost most of ${gone.join(', ')}: ${JSON.stringify(v)}`);
     await keep();
     for (const f of ['cameras.bin', 'version.json']) fs.copyFileSync(`${here}/new/${f}`, path.join(data, f));
     console.log('new list', JSON.stringify(v));

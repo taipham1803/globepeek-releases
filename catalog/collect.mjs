@@ -1,20 +1,27 @@
-// Fetches every feed and turns it into one list of records. A feed that fails tonight keeps last night's copy.
+// Fetches every feed and turns it into one list of records. A feed that fails keeps the copy of the run before (on GitHub: from the
+// cache, see the workflow). On 25 December 2026 there was no such copy, and Iceland was missing for a few hours.
 import fs from 'node:fs';
 import path from 'node:path';
 import { readers, clean } from './sources.mjs';
 
-export async function fetchFeeds(dir, { offline = false } = {}) {
+const feeds = () => Object.values(readers).flatMap((r) => Object.entries(r.feeds)).filter(([, u]) => u !== 'content');
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+export async function fetchFeeds(dir, { offline = false, pause = [5e3, 25e3], jobs = feeds() } = {}) {
   fs.mkdirSync(dir, { recursive: true });
-  const jobs = Object.values(readers).flatMap((r) => Object.entries(r.feeds)).filter(([, u]) => u !== 'content');
   if (offline) return;
   await Promise.all(jobs.map(async ([file, url]) => {
     for (let i = 0; i < 3; i++) {
       try {
         const r = await fetch(url, { headers: { 'user-agent': 'camera-catalog/1.0', 'accept-encoding': 'gzip' }, signal: AbortSignal.timeout(90000) });
         const b = Buffer.from(await r.arrayBuffer());
-        if (r.ok && b.length > 500) return fs.writeFileSync(path.join(dir, file), b);
-        throw new Error(`status ${r.status}, ${b.length} bytes`);
-      } catch (e) { if (i === 2) console.log(`::warning::${file}: ${e.message}; using the previous copy`); }
+        if (!r.ok || b.length <= 500) throw new Error(`status ${r.status}, ${b.length} bytes`);
+        if (/json$/.test(file)) JSON.parse(decode(b)); // half a file must not replace a whole one
+        return fs.writeFileSync(path.join(dir, file), b);
+      } catch (e) {
+        if (i < 2) await sleep(pause[i]);
+        else console.log(`::warning::${file}: ${e.message}; ${fs.existsSync(path.join(dir, file)) ? 'using the previous copy' : 'and there is no previous copy'}`);
+      }
     }
   }));
 }
@@ -34,3 +41,6 @@ export function records(dir, contentDir, sources, removed = new Set()) {
   }
   return out;
 }
+
+/** Sources in use that had cameras in the list online and lost most of them in the new one: a fault, not news. */
+export const lost = (old, now, sources) => sources.filter((s) => s.use && (old?.[s.key] ?? 0) > 5 && (now?.[s.key] ?? 0) < old[s.key] / 2).map((s) => s.key);
