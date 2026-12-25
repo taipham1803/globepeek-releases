@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Globepeek: open a window to anywhere</title>
-<meta name="description" content="A night globe where every lit window is a public live camera. Tap one and see what it looks like there, right now. Free for iPhone and iPad.">
-<meta name="theme-color" content="#0A1020">
-<meta property="og:title" content="Globepeek: open a window to anywhere">
-<meta property="og:description" content="Every lit window on this globe is a public camera. Tap one and look out.">
+<title>Globepeek: the world is on</title>
+<meta name="description" content="Thousands of public cameras on one globe, and a television that never ends. Touch a place and see what it looks like there, right now. Free for iPhone and iPad.">
+<meta name="theme-color" content="#090A0C">
+<meta property="og:title" content="Globepeek: the world is on">
+<meta property="og:description" content="Thousands of public cameras on one globe. Touch one and see what it looks like there, right now.">
 <meta property="og:image" content="https://taipham1803.github.io/globepeek-releases/img/share.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,59 +17,76 @@
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="top"><a class="brand" href="./"><img src="img/icon.png" alt="" width="34" height="34">Globepeek</a>
-<nav><a href="#features">Features</a><a href="#price">Price</a><a href="sources.html">Cameras</a><a href="support.html">Help</a></nav></header>
+<header class="top"><a class="brand" href="./"><img src="img/icon.png" alt="" width="36" height="36">Globepeek</a>
+<nav><a href="#channels">Channels</a><a href="#features">Features</a><a href="#price">Price</a><a href="sources.html">Cameras</a><a href="support.html">Help</a></nav></header>
 
 <main>
 <section class="hero" id="hero">
-  <canvas id="globe" aria-label="Globe with camera windows. Drag to turn it."></canvas>
-  <div id="labels" aria-hidden="true"></div>
   <div class="say">
-    <h1>Open a window to anywhere.</h1>
-    <p>Every lit window on this globe is a public camera. Touch one and see what it looks like there, right now.</p>
+    <h1>The world is&nbsp;on.</h1>
+    <p>Thousands of public cameras on one globe. Turn it, touch a light, and see what it looks like there right now.</p>
     <div class="go"><button class="key" id="peek"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>Peek somewhere</button>
     <a class="key quiet store" href="#get" data-store>Get the app</a></div>
   </div>
-  <div class="lights" id="lights" role="group" aria-label="Time of day"><button aria-pressed="true" data-l="0">All windows</button><button aria-pressed="false" data-l="1">Sunrise now</button><button aria-pressed="false" data-l="2">Sunset now</button><button aria-pressed="false" data-l="3">Midnight now</button></div>
-  <p class="count" id="count"></p>
-</section>
-
-<section class="film" id="film" hidden>
-  <div class="arch"><video id="video" playsinline preload="none" poster="video/poster.jpg"></video><button class="play" id="play" aria-label="Play the film with sound"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg><span>Watch with sound</span></button></div>
-  <p class="credit">Pictures: U.S. Geological Survey, Fintraffic / digitraffic.fi (CC BY 4.0), Icelandic Road and Coastal Administration (CC BY 4.0), DriveBC (Open Government Licence – British Columbia), Caltrans. Cropped, some shown as time-lapses. <a href="sources.html">All sources and licences</a></p>
+  <div class="desk">
+    <div class="monitor main"><div class="picture"><canvas id="globe" aria-label="Globe with camera lights. Drag to turn it, touch a light to open the camera."></canvas><div id="labels" aria-hidden="true"></div></div>
+    <div class="strip"><span id="count">Counting cameras</span><time id="utc"></time></div></div>
+    <div class="keys" id="lights" role="group" aria-label="Time of day"><button aria-pressed="true" data-l="0">All cameras</button><button aria-pressed="false" data-l="1">Sunrise now</button><button aria-pressed="false" data-l="2">Sunset now</button><button aria-pressed="false" data-l="3">Midnight now</button></div>
+  </div>
 </section>
 
 <section class="now" aria-labelledby="h-now">
-  <h2 id="h-now">Out of the window at this moment</h2>
+  <h2 id="h-now">On the wall at this moment</h2>
   <p class="lead">Not recordings. These pictures load straight from the cameras while you read.</p>
-  <div class="row" id="row"></div>
+  <div class="wall" id="wall"></div>
+</section>
+
+<section class="channels" id="channels">
+  <div class="intro"><h2>Nothing on? Try the next channel.</h2>
+  <p class="lead">In the app, Channels is a television that never ends. Here is a small one. Press the remote.</p></div>
+  <div class="set">
+    <div class="monitor tv" id="tv"><div class="picture"><div class="glass" id="tv-glass"></div><canvas class="snow" id="tv-snow" width="180" height="120"></canvas><b class="number" id="tv-number" aria-hidden="true"></b></div>
+    <div class="strip"><span class="sign" id="tv-kind"></span><time id="tv-time"></time></div></div>
+    <div class="side"><div class="what" aria-live="polite"><b id="tv-no">01</b><div><h3 id="tv-name">Warming up</h3><p id="tv-place"></p><p class="credit" id="tv-credit"></p></div></div>
+    <div class="remote" role="group" aria-label="Remote">
+      <button id="r-peek"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>Surprise</button>
+      <div class="rocker"><button id="r-up" aria-label="Next channel"><svg viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></svg></button><span>Channel</span><button id="r-down" aria-label="Previous channel"><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button></div>
+      <button id="r-auto" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.4-5.5M19.5 3.5v4h-4"/></svg>Auto</button>
+    </div></div>
+  </div>
+</section>
+
+<section class="film" id="film" hidden>
+  <div class="monitor"><div class="picture"><video id="video" playsinline preload="none" poster="video/poster.jpg"></video><button class="key" id="play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg>Watch with sound</button></div>
+  <div class="strip"><span>Globepeek, the film</span><time id="film-time"></time></div></div>
+  <p class="credit">Pictures: U.S. Geological Survey, Fintraffic / digitraffic.fi (CC BY 4.0), Icelandic Road and Coastal Administration (CC BY 4.0), DriveBC (Open Government Licence – British Columbia), Caltrans. Cropped, some shown as time-lapses. <a href="sources.html">All sources and licenses</a></p>
 </section>
 
 <section class="feat" id="features">
-  <article class="wide"><div><h2>Follow the sunrise around the world</h2><p>Globepeek works out where the sun really is and lights only the windows where the day is starting. Or ending. Or where it is the quiet middle of the night.</p></div><figure class="arch"><img src="img/f-sunrise.jpg" alt="The globe with the line of sunrise and lit windows along it" loading="lazy" width="900" height="900"></figure></article>
-  <article class="pit"><div><h2>Step into the Cockpit</h2><p>One tap and the globe turns into an instrument panel, with night sight, a heat look and today's earthquakes from the U.S. Geological Survey. The looks are effects, and the app says so.</p></div><figure class="arch"><img src="img/f-cockpit.jpg" alt="The green Cockpit globe with flight data" loading="lazy" width="900" height="900"></figure></article>
+  <article class="wide"><div><h2>Follow the sunrise around the world</h2><p>Globepeek works out where the sun really is and shows only the cameras where the day is starting. Or ending. Or where it is the quiet middle of the night.</p></div><figure class="monitor"><div class="picture"><img src="img/f-sunrise.jpg" alt="The globe with the line of sunrise and camera lights along it" loading="lazy" width="1000" height="762"></div><figcaption class="strip"><span>Sunrise now</span></figcaption></figure></article>
+  <article class="wide pit"><div><h2>Step into the Cockpit</h2><p>One tap and the globe turns into an instrument panel, with night sight, a heat look and today's earthquakes from the U.S. Geological Survey. The looks are effects, and the app says so.</p></div><figure class="monitor"><div class="picture"><img src="img/f-cockpit.jpg" alt="The green Cockpit globe with flight data" loading="lazy" width="1000" height="762"></div><figcaption class="strip"><span>Cockpit</span></figcaption></figure></article>
   <div class="tiles">
-    <article><h3>Camera wall</h3><p>Four windows at once on iPad, two on iPhone.</p><img src="img/f-wall.jpg" alt="" loading="lazy"></article>
-    <article><h3>Window mode</h3><p>Only the view and a clock, for the tablet on your desk.</p><img src="img/f-window.jpg" alt="" loading="lazy"></article>
-    <article><h3>Passport</h3><p>Look out for ten seconds and the country stamps your passport.</p><img src="img/f-passport.jpg" alt="" loading="lazy"></article>
-    <article><h3>Postcards</h3><p>Send the view as it is, with its place, time and weather.</p><img src="img/f-postcard.jpg" alt="" loading="lazy"></article>
-    <article><h3>Window compass</h3><p>Point your phone and see which windows lie that way.</p><img src="img/f-compass.jpg" alt="" loading="lazy"></article>
-    <article><h3>Look around</h3><p>360° photos and landmarks to circle in 3D.</p><img src="img/f-sphere.jpg" alt="" loading="lazy"></article>
+    <figure class="monitor"><div class="picture"><img src="img/f-wall.jpg" alt="" loading="lazy"></div><figcaption><h3>Camera wall</h3><p>Four cameras at once on iPad, two on iPhone.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img src="img/f-big.jpg" alt="" loading="lazy"></div><figcaption><h3>Big screen</h3><p>Only the picture and a clock, for the tablet on your desk.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img src="img/f-passport.jpg" alt="" loading="lazy"></div><figcaption><h3>Passport</h3><p>Watch a place for ten seconds and its country stamps your passport.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img src="img/f-postcard.jpg" alt="" loading="lazy"></div><figcaption><h3>Postcards</h3><p>Send the picture as it is, with its place, time and weather.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img src="img/f-compass.jpg" alt="" loading="lazy"></div><figcaption><h3>Camera compass</h3><p>Point your phone and see which cameras lie that way.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img src="img/f-sphere.jpg" alt="" loading="lazy"></div><figcaption><h3>Look around</h3><p>360° photos, and landmarks to circle in 3D.</p></figcaption></figure>
   </div>
 </section>
 
 <section class="plain" id="honest">
   <h2>We tell you what you are looking at</h2>
-  <p class="lead">Many "live" apps show old clips. Every window in Globepeek carries one of these signs.</p>
-  <ul><li><b class="live">Live video</b>A stream that is running now.</li><li><b class="clip">Short clip</b>A few seconds of video, renewed every few minutes.</li><li><b class="still">Picture</b>A photo, with the time it was taken and when the next one comes.</li></ul>
-  <p>Our computers knock on the cameras' doors every night. When one stays dark, the app moves on to a window nearby. Some will still be off when you come by. That is how it goes with real cameras.</p>
+  <p class="lead">Many "live" apps show old clips. Under every picture in Globepeek is one of these signs.</p>
+  <ul><li><b class="sign live">Live video</b>A stream that is running now.</li><li><b class="sign clip">Short clip</b>A few seconds of video, renewed every few minutes.</li><li><b class="sign still">Picture</b>A photo, with the time it was taken and when the next one comes.</li></ul>
+  <p>Our computers call every camera each night. When one has no signal, the app switches to a camera nearby. Some will still be off when you come by. That is how it goes with real cameras.</p>
 </section>
 
 <section class="price" id="price">
   <h2>Every camera is free to watch</h2>
   <div class="cols">
-    <article><h3>Free</h3><ul><li>All cameras, search, Peek, sunrise and sunset</li><li>Saved windows without a limit, and the passport</li><li>Compass, world clock, landmarks, 360° photos</li><li>Night sight, basic postcards and photo stamps</li><li>All five app icons</li></ul><p>With some ads. None on your first day, and none on a camera's picture.</p></article>
-    <article class="pro"><h3>Pro</h3><ul><li>No ads at all</li><li>Camera wall and Window mode as long as you like</li><li>The whole Cockpit and every colored glass</li><li>Every postcard, moving ones too</li><li>Folders, iCloud, more widgets and globe colors</li></ul><p><strong>$14.99 a year, or $24.99 once and yours forever.</strong> Prices for the U.S.; they differ a little elsewhere.</p></article>
+    <article><h3>Free</h3><ul><li>All cameras, Channels, search, Peek, sunrise and sunset</li><li>Saved cameras without a limit, and the passport</li><li>Compass, world clock, landmarks, 360° photos</li><li>Night sight, basic postcards and photo stamps</li><li>All ten app icons</li></ul><p>With some ads. None on your first day, and none on a camera's picture.</p></article>
+    <article class="pro"><h3>Pro</h3><ul><li>No ads at all</li><li>Camera wall and Big screen as long as you like</li><li>The whole Cockpit and every filter</li><li>Every postcard, moving ones too</li><li>Folders, iCloud, more widgets and globe colors</li></ul><p><strong>$14.99 a year, or $24.99 once and yours forever.</strong> Prices for the U.S.; they differ a little elsewhere.</p></article>
   </div>
 </section>
 
@@ -83,18 +100,19 @@
 </section>
 
 <section class="get" id="get">
-  <img src="img/icon.png" alt="" width="96" height="96">
-  <h2>The view is waiting.</h2>
+  <img src="img/icon.png" alt="" width="112" height="112">
+  <h2>Stay tuned.</h2>
   <p id="soon">Coming to the App Store for iPhone and iPad with iOS 18 or later.</p>
   <a class="key store" data-store hidden>Get it on the App Store</a>
 </section>
 </main>
 
-<footer><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Help and contact</a><a href="sources.html">Camera sources</a></nav><p>Place names: GeoNames, CC BY 4.0. Map: Natural Earth. Night lights: NASA. 360° photos: Poly Haven, CC0.</p><p>© 2026 Tai Pham</p></footer>
+<footer><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Help and contact</a><a href="sources.html">Camera sources</a></nav><p>Place names: GeoNames, CC BY 4.0. Map: Natural Earth. Night lights: NASA. 360° photos: Poly Haven, CC0. Earth in the app icon: Solar System Scope, CC BY 4.0, adapted.</p><p>© 2026 Tai Pham</p></footer>
 
-<dialog id="window"><div class="pane"><div class="glass" id="glass"></div><div class="leaf l"></div><div class="leaf r"></div></div>
-<div class="about"><span class="sign" id="w-kind"></span><h2 id="w-name"></h2><p id="w-place"></p><p class="time" id="w-time"></p><p class="credit" id="w-credit"></p>
-<div class="go"><button class="key" id="w-next">Another window</button><button class="key quiet" id="w-close">Close</button></div></div></dialog>
+<dialog id="screen"><div class="monitor"><div class="picture"><div class="glass" id="glass"></div><canvas class="snow" id="snow" width="180" height="120"></canvas></div>
+<div class="strip"><span class="sign" id="w-kind"></span><time id="w-time"></time></div></div>
+<div class="about"><h2 id="w-name"></h2><p id="w-place"></p><p class="credit" id="w-credit"></p>
+<div class="go"><button class="key" id="w-next">Another camera</button><button class="key quiet" id="w-close">Close</button></div></div></dialog>
 <script type="module" src="app.js"></script>
 </body>
 </html>
