@@ -100,7 +100,8 @@ class Television {
 }
 $('#r-up').onclick = () => tv?.zap(1); $('#r-down').onclick = () => tv?.zap(-1); $('#r-auto').onclick = () => { if (!tv) return; tv.auto(!tv.rolling); if (tv.rolling) tv.zap(1); };
 $('#r-peek').onclick = () => { if (tv) tv.zap(1 + Math.floor(Math.random() * (tv.list.length - 2))); };
-new IntersectionObserver(([e]) => { if (!tv) return; if (e.isIntersecting && !tv.used) tv.show(); else if (!e.isIntersecting && tv.used) tv.pause(); }, { threshold: 0.25 }).observe($('#tv'));
+const warm = new Screen('#tv-glass', '#tv-snow'); warm.noise(true); // snow until the list of cameras is here
+const near = new IntersectionObserver(([e]) => { if (!tv) return; if (e.isIntersecting && !tv.used) tv.show(); else if (!e.isIntersecting && tv.used) tv.pause(); }, { threshold: 0.25 }); near.observe($('#tv'));
 
 const film = $('#film'), video = $('#video');
 fetch('video/film.mp4', { method: 'HEAD' }).then((r) => { if (r.ok) film.hidden = false; }).catch(() => {});
@@ -149,7 +150,8 @@ try {
   const taken = new Set(), pick = (kinds, each, ok = () => true) => { const out = []; for (const k of kinds) { globe.filter([k], 0, true, Date.now() / 1000); const got = []; for (const c of JSON.parse(globe.highlights(40))) { if (got.length === each) break; if (!ok(c) || dull.test(c.id) || taken.has(c.id) || taken.has(c.place + c.country)) continue; got.push(c); taken.add(c.id).add(c.place + c.country); } out.push(got); } return Array.from({ length: each }, (_, n) => out.map((g) => g[n]).filter(Boolean)).flat(); };
   const places = ['volcano', 'coast', 'mountain', 'city', 'harbor', 'snow', 'river', 'landmark', 'lake', 'road'];
   wall(pick(places, 3, (c) => c.kind !== 'tube' || c.still)); const day = (c) => (lit(c) ? 0 : 1);
-  tv = new Television(pick(places, 4, (c) => c.kind !== 'tube').sort((a, b) => day(a) - day(b))); // where it is light comes first light(0);
+  tv = new Television(pick(places, 4, (c) => c.kind !== 'tube').sort((a, b) => day(a) - day(b))); // where it is light comes first
+  warm.off(); near.unobserve($('#tv')); near.observe($('#tv')); // asks again, for somebody who is already looking at the television light(0);
   $('#lights').onclick = (e) => { const l = e.target.dataset?.l; if (l !== undefined) light(+l); };
   window.globe = globe; window.look = look; window.tv = tv; requestAnimationFrame(loop); cv.classList.add('on'); document.body.dataset.ready = gpu ? 'webgpu' : 'webgl';
   const c = ask.get('c') && globe.camera(ask.get('c')); if (c) open(JSON.parse(c), 900);

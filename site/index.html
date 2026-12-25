@@ -12,12 +12,15 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <!--app-banner-->
-<link rel="icon" href="img/icon-64.png"><link rel="apple-touch-icon" href="img/icon.png">
+<link rel="icon" href="img/icon-64.png"><link rel="apple-touch-icon" href="img/icon-224.png">
 <link rel="preload" href="fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/globe.webp" as="image" fetchpriority="high">
+<link rel="modulepreload" href="globe.js">
+<link rel="preload" href="globe_bg.wasm" as="fetch" crossorigin><link rel="preload" href="data/cameras.bin" as="fetch" crossorigin><link rel="preload" href="data/world.bin" as="fetch" crossorigin><link rel="preload" href="data/lights-2k.jpg" as="fetch" crossorigin><link rel="preload" href="data/land-2k.jpg" as="fetch" crossorigin><link rel="preload" href="data/relief-2k.jpg" as="fetch" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="top"><a class="brand" href="./"><img src="img/icon.png" alt="" width="36" height="36">Globepeek</a>
+<header class="top"><a class="brand" href="./"><img src="img/icon-224.png" alt="" width="36" height="36">Globepeek</a>
 <nav><a href="#channels">Channels</a><a href="#features">Features</a><a href="#price">Price</a><a href="sources.html">Cameras</a><a href="support.html">Help</a></nav></header>
 
 <main>
@@ -63,15 +66,15 @@
 </section>
 
 <section class="feat" id="features">
-  <article class="wide"><div><h2>Follow the sunrise around the world</h2><p>Globepeek works out where the sun really is and shows only the cameras where the day is starting. Or ending. Or where it is the quiet middle of the night.</p></div><figure class="monitor"><div class="picture"><img src="img/f-sunrise.jpg" alt="The globe with the line of sunrise and camera lights along it" loading="lazy" width="1000" height="762"></div><figcaption class="strip"><span>Sunrise now</span></figcaption></figure></article>
-  <article class="wide pit"><div><h2>Step into the Cockpit</h2><p>One tap and the globe turns into an instrument panel, with night sight, a heat look and today's earthquakes from the U.S. Geological Survey. The looks are effects, and the app says so.</p></div><figure class="monitor"><div class="picture"><img src="img/f-cockpit.jpg" alt="The green Cockpit globe with flight data" loading="lazy" width="1000" height="762"></div><figcaption class="strip"><span>Cockpit</span></figcaption></figure></article>
+  <article class="wide"><div><h2>Follow the sunrise around the world</h2><p>Globepeek works out where the sun really is and shows only the cameras where the day is starting. Or ending. Or where it is the quiet middle of the night.</p></div><figure class="monitor"><div class="picture"><img fetchpriority="low" src="img/f-sunrise.jpg" alt="The globe with the line of sunrise and camera lights along it" loading="lazy" width="1000" height="762"></div><figcaption class="strip"><span>Sunrise now</span></figcaption></figure></article>
+  <article class="wide pit"><div><h2>Step into the Cockpit</h2><p>One tap and the globe turns into an instrument panel, with night sight, a heat look and today's earthquakes from the U.S. Geological Survey. The looks are effects, and the app says so.</p></div><figure class="monitor"><div class="picture"><img fetchpriority="low" src="img/f-cockpit.jpg" alt="The green Cockpit globe with flight data" loading="lazy" width="1000" height="762"></div><figcaption class="strip"><span>Cockpit</span></figcaption></figure></article>
   <div class="tiles">
-    <figure class="monitor"><div class="picture"><img src="img/f-wall.jpg" alt="" loading="lazy"></div><figcaption><h3>Camera wall</h3><p>Four cameras at once on iPad, two on iPhone.</p></figcaption></figure>
-    <figure class="monitor"><div class="picture"><img src="img/f-big.jpg" alt="" loading="lazy"></div><figcaption><h3>Big screen</h3><p>Only the picture and a clock, for the tablet on your desk.</p></figcaption></figure>
-    <figure class="monitor"><div class="picture"><img src="img/f-passport.jpg" alt="" loading="lazy"></div><figcaption><h3>Passport</h3><p>Watch a place for ten seconds and its country stamps your passport.</p></figcaption></figure>
-    <figure class="monitor"><div class="picture"><img src="img/f-postcard.jpg" alt="" loading="lazy"></div><figcaption><h3>Postcards</h3><p>Send the picture as it is, with its place, time and weather.</p></figcaption></figure>
-    <figure class="monitor"><div class="picture"><img src="img/f-compass.jpg" alt="" loading="lazy"></div><figcaption><h3>Camera compass</h3><p>Point your phone and see which cameras lie that way.</p></figcaption></figure>
-    <figure class="monitor"><div class="picture"><img src="img/f-sphere.jpg" alt="" loading="lazy"></div><figcaption><h3>Look around</h3><p>360° photos, and landmarks to circle in 3D.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img fetchpriority="low" src="img/f-wall.jpg" alt="" loading="lazy"></div><figcaption><h3>Camera wall</h3><p>Four cameras at once on iPad, two on iPhone.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img fetchpriority="low" src="img/f-big.jpg" alt="" loading="lazy"></div><figcaption><h3>Big screen</h3><p>Only the picture and a clock, for the tablet on your desk.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img fetchpriority="low" src="img/f-passport.jpg" alt="" loading="lazy"></div><figcaption><h3>Passport</h3><p>Watch a place for ten seconds and its country stamps your passport.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img fetchpriority="low" src="img/f-postcard.jpg" alt="" loading="lazy"></div><figcaption><h3>Postcards</h3><p>Send the picture as it is, with its place, time and weather.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img fetchpriority="low" src="img/f-compass.jpg" alt="" loading="lazy"></div><figcaption><h3>Camera compass</h3><p>Point your phone and see which cameras lie that way.</p></figcaption></figure>
+    <figure class="monitor"><div class="picture"><img fetchpriority="low" src="img/f-sphere.jpg" alt="" loading="lazy"></div><figcaption><h3>Look around</h3><p>360° photos, and landmarks to circle in 3D.</p></figcaption></figure>
   </div>
 </section>
 
@@ -100,7 +103,7 @@
 </section>
 
 <section class="get" id="get">
-  <img src="img/icon.png" alt="" width="112" height="112">
+  <img src="img/icon-224.png" alt="" width="112" height="112">
   <h2>Stay tuned.</h2>
   <p id="soon">Coming to the App Store for iPhone and iPad with iOS 18 or later.</p>
   <a class="key store" data-store hidden>Get it on the App Store</a>
